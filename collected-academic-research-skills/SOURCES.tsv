@@ -1,0 +1,34 @@
+source_folder	repository_url	selection_notes
+Imbad0202__academic-research-skills	https://github.com/Imbad0202/academic-research-skills	Academic research pipeline skill directories plus shared references/docs.
+lingzhi227__agent-research-skills	https://github.com/lingzhi227/agent-research-skills	Academic research lifecycle skills and commands.
+bytedance__deer-flow	https://github.com/bytedance/deer-flow	Public systematic literature review and academic paper review skills.
+K-Dense-AI__claude-scientific-skills	https://github.com/K-Dense-AI/claude-scientific-skills	Scientific skills directory and docs.
+K-Dense-AI__claude-scientific-writer	https://github.com/K-Dense-AI/claude-scientific-writer	Claude scientific writer skills and docs.
+yananlong__codex-skills	https://github.com/yananlong/codex-skills	Codex research skills.
+Sologa__codex-pipeline	https://github.com/Sologa/codex-pipeline	Codex scientific and research skills under .codex/skills.
+andrehuang__research-companion	https://github.com/andrehuang/research-companion	Codex research companion plus supporting agents/principles.
+wanshuiyin__Auto-claude-code-research-in-sleep	https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep	Research, paper, experiment, review, and Codex mirror skills.
+endigo__claude-skills	https://github.com/endigo/claude-skills	Academic research writer skill.
+TerryTong-Git__AstraBashControl-backup	https://github.com/TerryTong-Git/AstraBashControl-backup	Academic research writing skill under .claude/skills.
+joshuaroll__research-skills	https://github.com/joshuaroll/research-skills	Semantic Scholar/arXiv academic research helper skills.
+AI-4-Phi__PhilLit	https://github.com/AI-4-Phi/PhilLit	Philosophy literature review and philosophy research skills.
+shubhamsaboo__awesome-llm-apps	https://github.com/shubhamsaboo/awesome-llm-apps	Academic researcher, deep research, and fact-checker skills.
+HaykTarkhanyan__dst_research	https://github.com/HaykTarkhanyan/dst_research	Scientific/research Claude skills and literature review materials.
+jamditis__claude-skills-journalism	https://github.com/jamditis/claude-skills-journalism	Academic writing, verification, data journalism, and research-adjacent skills.
+flonat__claude-research	https://github.com/flonat/claude-research	PhD researcher workflow skills.
+chrisblattman__claudeblattman	https://github.com/chrisblattman/claudeblattman	Claude Code for academics skills and workflow docs.
+ymx10086__ResearchClaw	https://github.com/ymx10086/ResearchClaw	ResearchClaw arXiv, literature review, citation, paper summary, and research workflow skills.
+Yuan1z0825__nature-skills	https://github.com/Yuan1z0825/nature-skills	Nature-oriented academic paper skill collection flagged by user.
+Boom5426__Nature-Paper-Skills	https://github.com/Boom5426/Nature-Paper-Skills	Nature paper writing/review skills flagged by user.
+luwill__research-skills	https://github.com/luwill/research-skills	Academic research workflow skills: medical imaging review, paper slide deck, and research proposal.
+Master-cai__Research-Paper-Writing-Skills	https://github.com/Master-cai/Research-Paper-Writing-Skills	ML/CV/NLP paper writing skill adapted from Peng Sida open research-writing notes.
+kgraph57__paper-writer-skill	https://github.com/kgraph57/paper-writer-skill	Medical/scientific IMRAD paper writing lifecycle skill.
+NousResearch__hermes-agent	https://github.com/NousResearch/hermes-agent	Hermes research-paper-writing pipeline skill for ML/AI papers.
+Ar9av__PaperOrchestra	https://github.com/Ar9av/PaperOrchestra	PaperOrchestra-derived AI research-paper writer skills, schemas, rubrics, and deterministic helpers.
+kesslerio__academic-deep-research-clawhub-skill	https://github.com/kesslerio/academic-deep-research-clawhub-skill	Academic deep research SKILL.md with evidence hierarchy, APA citations, and multi-cycle research protocol.
+rand__cc-polymath	https://github.com/rand/cc-polymath	Research methodology discovery and related academic workflow skills surfaced through SkillsMP.
+pur3v4d3r__pur3-pkb-codebase	https://github.com/pur3v4d3r/pur3-pkb-codebase	Literature review assistant source surfaced through MCPMarket.
+kjgarza__marketplace-claude	https://github.com/kjgarza/marketplace-claude	Scholarly literature review skill source surfaced through MCPMarket.
+jkitchin__skillz	https://github.com/jkitchin/skillz	Scientific literature review / research skill source surfaced through MCPMarket.
+ihmorol__unsw-nb15-handling-binary-multiclass-ids	https://github.com/ihmorol/unsw-nb15-handling-binary-multiclass-ids	ML paper peer-review skill source surfaced through MCPMarket.
+K-Dense-AI__scientific-agent-skills	https://github.com/K-Dense-AI/scientific-agent-skills	Scientific agent skills repository surfaced in second search; included for completeness and packaging comparison.

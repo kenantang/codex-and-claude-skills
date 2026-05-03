@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research Paper Plan"
+  short_description: "Turn evidence into a paper plan with optional collaboration"
+  default_prompt: "Use $research-paper-plan to turn supported claims and evidence into a paper plan that works directly or as the paper stage inside a larger research workflow."
+
+policy:
+  allow_implicit_invocation: true

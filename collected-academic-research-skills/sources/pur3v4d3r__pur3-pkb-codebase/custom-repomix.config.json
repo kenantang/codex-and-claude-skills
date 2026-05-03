@@ -1,0 +1,61 @@
+{
+  "$schema": "https://repomix.com/schemas/latest/schema.json",
+  "$comment": "AI-Optimized Repomix Config - Scoped Tree + Full Content",
+  "input": {
+    "maxFileSize": 1048576
+  },
+  "output": {
+    "filePath": "analysis-prompt_engineering-specialist-agent-v1.0.0.repomix.md",
+    "style": "markdown",
+    "parsableStyle": false,
+    "fileSummary": true,
+    "directoryStructure": true,
+    "files": true,
+    "removeComments": false,
+    "removeEmptyLines": true,
+    "compress": false,
+    "topFilesLength": 15,
+    "showLineNumbers": true,
+    "truncateBase64": false,
+    "copyToClipboard": true,
+    "includeFullDirectoryStructure": false,
+    "tokenCountTree": true,
+    "headerText": "",
+    "git": {
+      "sortByChanges": false,
+      "sortByChangesMaxCommits": 50,
+      "includeDiffs": false,
+      "includeLogs": false,
+      "includeLogsCount": 10
+    }
+  },
+  "include":[
+    "D:\\10_pur3v4d3r's-vault\\999-v4d3r\\_prompts\\**",
+  
+  ],
+  "exclude": {
+    "paths": [],
+    "extensions": []
+  },
+  "ignore": {
+    "useGitignore": false,
+    "useDotIgnore": false,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      ".git/**",
+      "node_modules/**"
+    ]
+  },
+  "metadata": {
+    "title": "Analysis of Prompt Engineering Specialist Agent v1.0.0",
+    "description": "Comprehensive analysis and breakdown of the Prompt Engineering Specialist Agent version 1.0.0, including its architecture, functionalities, and implementation details.",
+    "author": "v4d3r",
+    "version": "1.0.0",
+    "tags": [
+      "AI",
+      "Prompt Engineering",
+      "Specialist Agent",
+      "Analysis"
+    ]
+  }
+}

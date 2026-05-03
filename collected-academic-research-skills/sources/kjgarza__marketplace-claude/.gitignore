@@ -1,0 +1,17 @@
+mise
+
+# Local settings with potentially sensitive data
+settings.local.json
+**/settings.local.json
+
+# Logs
+logs/
+*.log
+
+evals/
+random/
+.DS_Store
+_shared/
+bookclub.local.md
+opportunity-knocks-01/
+ideation-showcase/

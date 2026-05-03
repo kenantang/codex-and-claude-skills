@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "smart-connections": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@yejianye/smart-connections-mcp"],
+      "env": {
+        "OBSIDIAN_VAULT": "D:\\10_pur3v4d3r's-vault"
+      }
+    }
+  },
+
+  "servers": {
+    "claude-code-explorer": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["D:\\10_pur3v4d3r's-vault\\mcp-server\\dist\\index.js"],
+      "env": { "CLAUDE_CODE_SRC_ROOT": "D:\\10_pur3v4d3r's-vault\\src" }
+    }
+  }
+}

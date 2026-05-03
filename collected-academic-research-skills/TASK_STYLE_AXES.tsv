@@ -1,0 +1,309 @@
+task	source	axis	density_per_1k
+Literature review / deep research	AI-4-Phi__PhilLit	guardrail	7.11
+Literature review / deep research	AI-4-Phi__PhilLit	evidence	11.29
+Literature review / deep research	AI-4-Phi__PhilLit	workflow	27.19
+Literature review / deep research	AI-4-Phi__PhilLit	rhetoric	6.69
+Literature review / deep research	AI-4-Phi__PhilLit	automation	16.31
+Literature review / deep research	AI-4-Phi__PhilLit	venue	0.42
+Literature review / deep research	AI-4-Phi__PhilLit	tool_api	8.78
+Literature review / deep research	Ar9av__PaperOrchestra	guardrail	9.21
+Literature review / deep research	Ar9av__PaperOrchestra	evidence	15.72
+Literature review / deep research	Ar9av__PaperOrchestra	workflow	22.22
+Literature review / deep research	Ar9av__PaperOrchestra	rhetoric	0.54
+Literature review / deep research	Ar9av__PaperOrchestra	automation	10.3
+Literature review / deep research	Ar9av__PaperOrchestra	venue	4.34
+Literature review / deep research	Ar9av__PaperOrchestra	tool_api	13.01
+Literature review / deep research	Boom5426__Nature-Paper-Skills	guardrail	0.0
+Literature review / deep research	Boom5426__Nature-Paper-Skills	evidence	9.96
+Literature review / deep research	Boom5426__Nature-Paper-Skills	workflow	0.0
+Literature review / deep research	Boom5426__Nature-Paper-Skills	rhetoric	1.11
+Literature review / deep research	Boom5426__Nature-Paper-Skills	automation	1.11
+Literature review / deep research	Boom5426__Nature-Paper-Skills	venue	5.53
+Literature review / deep research	Boom5426__Nature-Paper-Skills	tool_api	0.0
+Literature review / deep research	kesslerio__academic-deep-research-clawhub-skill	guardrail	9.48
+Literature review / deep research	kesslerio__academic-deep-research-clawhub-skill	evidence	28.44
+Literature review / deep research	kesslerio__academic-deep-research-clawhub-skill	workflow	9.48
+Literature review / deep research	kesslerio__academic-deep-research-clawhub-skill	rhetoric	14.22
+Literature review / deep research	kesslerio__academic-deep-research-clawhub-skill	automation	0.0
+Literature review / deep research	kesslerio__academic-deep-research-clawhub-skill	venue	0.0
+Literature review / deep research	kesslerio__academic-deep-research-clawhub-skill	tool_api	4.74
+Literature review / deep research	kjgarza__marketplace-claude	guardrail	3.19
+Literature review / deep research	kjgarza__marketplace-claude	evidence	20.48
+Literature review / deep research	kjgarza__marketplace-claude	workflow	5.92
+Literature review / deep research	kjgarza__marketplace-claude	rhetoric	3.64
+Literature review / deep research	kjgarza__marketplace-claude	automation	0.0
+Literature review / deep research	kjgarza__marketplace-claude	venue	5.46
+Literature review / deep research	kjgarza__marketplace-claude	tool_api	23.21
+Literature review / deep research	lingzhi227__agent-research-skills	guardrail	13.21
+Literature review / deep research	lingzhi227__agent-research-skills	evidence	8.4
+Literature review / deep research	lingzhi227__agent-research-skills	workflow	33.61
+Literature review / deep research	lingzhi227__agent-research-skills	rhetoric	1.8
+Literature review / deep research	lingzhi227__agent-research-skills	automation	11.4
+Literature review / deep research	lingzhi227__agent-research-skills	venue	1.8
+Literature review / deep research	lingzhi227__agent-research-skills	tool_api	12.61
+Literature review / deep research	shubhamsaboo__awesome-llm-apps	guardrail	1.23
+Literature review / deep research	shubhamsaboo__awesome-llm-apps	evidence	7.4
+Literature review / deep research	shubhamsaboo__awesome-llm-apps	workflow	0.0
+Literature review / deep research	shubhamsaboo__awesome-llm-apps	rhetoric	1.23
+Literature review / deep research	shubhamsaboo__awesome-llm-apps	automation	0.0
+Literature review / deep research	shubhamsaboo__awesome-llm-apps	venue	2.47
+Literature review / deep research	shubhamsaboo__awesome-llm-apps	tool_api	1.23
+Literature review / deep research	wanshuiyin__Auto-claude-code-research-in-sleep	guardrail	5.33
+Literature review / deep research	wanshuiyin__Auto-claude-code-research-in-sleep	evidence	13.09
+Literature review / deep research	wanshuiyin__Auto-claude-code-research-in-sleep	workflow	6.06
+Literature review / deep research	wanshuiyin__Auto-claude-code-research-in-sleep	rhetoric	1.45
+Literature review / deep research	wanshuiyin__Auto-claude-code-research-in-sleep	automation	8.97
+Literature review / deep research	wanshuiyin__Auto-claude-code-research-in-sleep	venue	8.0
+Literature review / deep research	wanshuiyin__Auto-claude-code-research-in-sleep	tool_api	36.61
+Literature review / deep research	ymx10086__ResearchClaw	guardrail	0.0
+Literature review / deep research	ymx10086__ResearchClaw	evidence	0.0
+Literature review / deep research	ymx10086__ResearchClaw	workflow	0.0
+Literature review / deep research	ymx10086__ResearchClaw	rhetoric	0.0
+Literature review / deep research	ymx10086__ResearchClaw	automation	0.0
+Literature review / deep research	ymx10086__ResearchClaw	venue	0.0
+Literature review / deep research	ymx10086__ResearchClaw	tool_api	0.0
+Manuscript writing / polishing	Ar9av__PaperOrchestra	guardrail	14.08
+Manuscript writing / polishing	Ar9av__PaperOrchestra	evidence	4.57
+Manuscript writing / polishing	Ar9av__PaperOrchestra	workflow	15.99
+Manuscript writing / polishing	Ar9av__PaperOrchestra	rhetoric	6.09
+Manuscript writing / polishing	Ar9av__PaperOrchestra	automation	12.94
+Manuscript writing / polishing	Ar9av__PaperOrchestra	venue	3.05
+Manuscript writing / polishing	Ar9av__PaperOrchestra	tool_api	13.32
+Manuscript writing / polishing	Boom5426__Nature-Paper-Skills	guardrail	6.62
+Manuscript writing / polishing	Boom5426__Nature-Paper-Skills	evidence	14.68
+Manuscript writing / polishing	Boom5426__Nature-Paper-Skills	workflow	3.93
+Manuscript writing / polishing	Boom5426__Nature-Paper-Skills	rhetoric	24.81
+Manuscript writing / polishing	Boom5426__Nature-Paper-Skills	automation	1.65
+Manuscript writing / polishing	Boom5426__Nature-Paper-Skills	venue	5.17
+Manuscript writing / polishing	Boom5426__Nature-Paper-Skills	tool_api	1.03
+Manuscript writing / polishing	Master-cai__Research-Paper-Writing-Skills	guardrail	5.09
+Manuscript writing / polishing	Master-cai__Research-Paper-Writing-Skills	evidence	25.47
+Manuscript writing / polishing	Master-cai__Research-Paper-Writing-Skills	workflow	5.09
+Manuscript writing / polishing	Master-cai__Research-Paper-Writing-Skills	rhetoric	76.4
+Manuscript writing / polishing	Master-cai__Research-Paper-Writing-Skills	automation	0.0
+Manuscript writing / polishing	Master-cai__Research-Paper-Writing-Skills	venue	5.09
+Manuscript writing / polishing	Master-cai__Research-Paper-Writing-Skills	tool_api	1.7
+Manuscript writing / polishing	NousResearch__hermes-agent	guardrail	7.73
+Manuscript writing / polishing	NousResearch__hermes-agent	evidence	9.83
+Manuscript writing / polishing	NousResearch__hermes-agent	workflow	13.53
+Manuscript writing / polishing	NousResearch__hermes-agent	rhetoric	9.83
+Manuscript writing / polishing	NousResearch__hermes-agent	automation	5.71
+Manuscript writing / polishing	NousResearch__hermes-agent	venue	5.88
+Manuscript writing / polishing	NousResearch__hermes-agent	tool_api	10.67
+Manuscript writing / polishing	Yuan1z0825__nature-skills	guardrail	11.94
+Manuscript writing / polishing	Yuan1z0825__nature-skills	evidence	14.33
+Manuscript writing / polishing	Yuan1z0825__nature-skills	workflow	1.19
+Manuscript writing / polishing	Yuan1z0825__nature-skills	rhetoric	40.6
+Manuscript writing / polishing	Yuan1z0825__nature-skills	automation	0.0
+Manuscript writing / polishing	Yuan1z0825__nature-skills	venue	0.6
+Manuscript writing / polishing	Yuan1z0825__nature-skills	tool_api	0.0
+Manuscript writing / polishing	jamditis__claude-skills-journalism	guardrail	1.08
+Manuscript writing / polishing	jamditis__claude-skills-journalism	evidence	4.87
+Manuscript writing / polishing	jamditis__claude-skills-journalism	workflow	1.62
+Manuscript writing / polishing	jamditis__claude-skills-journalism	rhetoric	5.95
+Manuscript writing / polishing	jamditis__claude-skills-journalism	automation	0.54
+Manuscript writing / polishing	jamditis__claude-skills-journalism	venue	9.73
+Manuscript writing / polishing	jamditis__claude-skills-journalism	tool_api	2.16
+Manuscript writing / polishing	kgraph57__paper-writer-skill	guardrail	9.47
+Manuscript writing / polishing	kgraph57__paper-writer-skill	evidence	5.65
+Manuscript writing / polishing	kgraph57__paper-writer-skill	workflow	22.44
+Manuscript writing / polishing	kgraph57__paper-writer-skill	rhetoric	10.14
+Manuscript writing / polishing	kgraph57__paper-writer-skill	automation	9.14
+Manuscript writing / polishing	kgraph57__paper-writer-skill	venue	11.3
+Manuscript writing / polishing	kgraph57__paper-writer-skill	tool_api	1.83
+Manuscript writing / polishing	kjgarza__marketplace-claude	guardrail	1.06
+Manuscript writing / polishing	kjgarza__marketplace-claude	evidence	6.91
+Manuscript writing / polishing	kjgarza__marketplace-claude	workflow	2.66
+Manuscript writing / polishing	kjgarza__marketplace-claude	rhetoric	7.44
+Manuscript writing / polishing	kjgarza__marketplace-claude	automation	1.06
+Manuscript writing / polishing	kjgarza__marketplace-claude	venue	8.51
+Manuscript writing / polishing	kjgarza__marketplace-claude	tool_api	1.06
+Manuscript writing / polishing	wanshuiyin__Auto-claude-code-research-in-sleep	guardrail	12.35
+Manuscript writing / polishing	wanshuiyin__Auto-claude-code-research-in-sleep	evidence	16.76
+Manuscript writing / polishing	wanshuiyin__Auto-claude-code-research-in-sleep	workflow	30.87
+Manuscript writing / polishing	wanshuiyin__Auto-claude-code-research-in-sleep	rhetoric	7.94
+Manuscript writing / polishing	wanshuiyin__Auto-claude-code-research-in-sleep	automation	10.88
+Manuscript writing / polishing	wanshuiyin__Auto-claude-code-research-in-sleep	venue	14.11
+Manuscript writing / polishing	wanshuiyin__Auto-claude-code-research-in-sleep	tool_api	10.59
+Citation / reference verification	Ar9av__PaperOrchestra	guardrail	9.21
+Citation / reference verification	Ar9av__PaperOrchestra	evidence	15.72
+Citation / reference verification	Ar9av__PaperOrchestra	workflow	22.22
+Citation / reference verification	Ar9av__PaperOrchestra	rhetoric	0.54
+Citation / reference verification	Ar9av__PaperOrchestra	automation	10.3
+Citation / reference verification	Ar9av__PaperOrchestra	venue	4.34
+Citation / reference verification	Ar9av__PaperOrchestra	tool_api	13.01
+Citation / reference verification	Boom5426__Nature-Paper-Skills	guardrail	8.08
+Citation / reference verification	Boom5426__Nature-Paper-Skills	evidence	94.21
+Citation / reference verification	Boom5426__Nature-Paper-Skills	workflow	1.35
+Citation / reference verification	Boom5426__Nature-Paper-Skills	rhetoric	14.8
+Citation / reference verification	Boom5426__Nature-Paper-Skills	automation	5.38
+Citation / reference verification	Boom5426__Nature-Paper-Skills	venue	14.8
+Citation / reference verification	Boom5426__Nature-Paper-Skills	tool_api	32.3
+Citation / reference verification	Imbad0202__academic-research-skills	guardrail	23.04
+Citation / reference verification	Imbad0202__academic-research-skills	evidence	21.65
+Citation / reference verification	Imbad0202__academic-research-skills	workflow	78.57
+Citation / reference verification	Imbad0202__academic-research-skills	rhetoric	1.11
+Citation / reference verification	Imbad0202__academic-research-skills	automation	6.66
+Citation / reference verification	Imbad0202__academic-research-skills	venue	2.22
+Citation / reference verification	Imbad0202__academic-research-skills	tool_api	4.72
+Citation / reference verification	lingzhi227__agent-research-skills	guardrail	9.62
+Citation / reference verification	lingzhi227__agent-research-skills	evidence	26.44
+Citation / reference verification	lingzhi227__agent-research-skills	workflow	2.4
+Citation / reference verification	lingzhi227__agent-research-skills	rhetoric	0.0
+Citation / reference verification	lingzhi227__agent-research-skills	automation	12.02
+Citation / reference verification	lingzhi227__agent-research-skills	venue	0.0
+Citation / reference verification	lingzhi227__agent-research-skills	tool_api	36.06
+Citation / reference verification	shubhamsaboo__awesome-llm-apps	guardrail	2.81
+Citation / reference verification	shubhamsaboo__awesome-llm-apps	evidence	47.82
+Citation / reference verification	shubhamsaboo__awesome-llm-apps	workflow	0.0
+Citation / reference verification	shubhamsaboo__awesome-llm-apps	rhetoric	15.47
+Citation / reference verification	shubhamsaboo__awesome-llm-apps	automation	0.0
+Citation / reference verification	shubhamsaboo__awesome-llm-apps	venue	0.0
+Citation / reference verification	shubhamsaboo__awesome-llm-apps	tool_api	0.0
+Citation / reference verification	wanshuiyin__Auto-claude-code-research-in-sleep	guardrail	18.81
+Citation / reference verification	wanshuiyin__Auto-claude-code-research-in-sleep	evidence	25.81
+Citation / reference verification	wanshuiyin__Auto-claude-code-research-in-sleep	workflow	7.01
+Citation / reference verification	wanshuiyin__Auto-claude-code-research-in-sleep	rhetoric	8.11
+Citation / reference verification	wanshuiyin__Auto-claude-code-research-in-sleep	automation	1.47
+Citation / reference verification	wanshuiyin__Auto-claude-code-research-in-sleep	venue	13.64
+Citation / reference verification	wanshuiyin__Auto-claude-code-research-in-sleep	tool_api	4.42
+Citation / reference verification	yananlong__codex-skills	guardrail	1.08
+Citation / reference verification	yananlong__codex-skills	evidence	22.78
+Citation / reference verification	yananlong__codex-skills	workflow	3.25
+Citation / reference verification	yananlong__codex-skills	rhetoric	6.51
+Citation / reference verification	yananlong__codex-skills	automation	1.08
+Citation / reference verification	yananlong__codex-skills	venue	0.0
+Citation / reference verification	yananlong__codex-skills	tool_api	33.62
+Peer review / rebuttal	Boom5426__Nature-Paper-Skills	guardrail	3.87
+Peer review / rebuttal	Boom5426__Nature-Paper-Skills	evidence	10.95
+Peer review / rebuttal	Boom5426__Nature-Paper-Skills	workflow	3.87
+Peer review / rebuttal	Boom5426__Nature-Paper-Skills	rhetoric	7.09
+Peer review / rebuttal	Boom5426__Nature-Paper-Skills	automation	2.58
+Peer review / rebuttal	Boom5426__Nature-Paper-Skills	venue	13.53
+Peer review / rebuttal	Boom5426__Nature-Paper-Skills	tool_api	0.0
+Peer review / rebuttal	Imbad0202__academic-research-skills	guardrail	11.89
+Peer review / rebuttal	Imbad0202__academic-research-skills	evidence	11.44
+Peer review / rebuttal	Imbad0202__academic-research-skills	workflow	16.93
+Peer review / rebuttal	Imbad0202__academic-research-skills	rhetoric	4.57
+Peer review / rebuttal	Imbad0202__academic-research-skills	automation	3.2
+Peer review / rebuttal	Imbad0202__academic-research-skills	venue	26.99
+Peer review / rebuttal	Imbad0202__academic-research-skills	tool_api	0.46
+Peer review / rebuttal	K-Dense-AI__scientific-agent-skills	guardrail	4.07
+Peer review / rebuttal	K-Dense-AI__scientific-agent-skills	evidence	5.55
+Peer review / rebuttal	K-Dense-AI__scientific-agent-skills	workflow	3.7
+Peer review / rebuttal	K-Dense-AI__scientific-agent-skills	rhetoric	3.7
+Peer review / rebuttal	K-Dense-AI__scientific-agent-skills	automation	0.0
+Peer review / rebuttal	K-Dense-AI__scientific-agent-skills	venue	1.48
+Peer review / rebuttal	K-Dense-AI__scientific-agent-skills	tool_api	4.44
+Peer review / rebuttal	lingzhi227__agent-research-skills	guardrail	4.32
+Peer review / rebuttal	lingzhi227__agent-research-skills	evidence	10.07
+Peer review / rebuttal	lingzhi227__agent-research-skills	workflow	15.83
+Peer review / rebuttal	lingzhi227__agent-research-skills	rhetoric	5.76
+Peer review / rebuttal	lingzhi227__agent-research-skills	automation	8.63
+Peer review / rebuttal	lingzhi227__agent-research-skills	venue	20.14
+Peer review / rebuttal	lingzhi227__agent-research-skills	tool_api	14.39
+Peer review / rebuttal	wanshuiyin__Auto-claude-code-research-in-sleep	guardrail	8.36
+Peer review / rebuttal	wanshuiyin__Auto-claude-code-research-in-sleep	evidence	9.62
+Peer review / rebuttal	wanshuiyin__Auto-claude-code-research-in-sleep	workflow	12.66
+Peer review / rebuttal	wanshuiyin__Auto-claude-code-research-in-sleep	rhetoric	5.06
+Peer review / rebuttal	wanshuiyin__Auto-claude-code-research-in-sleep	automation	7.85
+Peer review / rebuttal	wanshuiyin__Auto-claude-code-research-in-sleep	venue	19.5
+Peer review / rebuttal	wanshuiyin__Auto-claude-code-research-in-sleep	tool_api	5.82
+Peer review / rebuttal	yananlong__codex-skills	guardrail	8.62
+Peer review / rebuttal	yananlong__codex-skills	evidence	11.99
+Peer review / rebuttal	yananlong__codex-skills	workflow	6.75
+Peer review / rebuttal	yananlong__codex-skills	rhetoric	7.12
+Peer review / rebuttal	yananlong__codex-skills	automation	4.12
+Peer review / rebuttal	yananlong__codex-skills	venue	12.37
+Peer review / rebuttal	yananlong__codex-skills	tool_api	3.37
+Figures / tables / slides	Ar9av__PaperOrchestra	guardrail	7.27
+Figures / tables / slides	Ar9av__PaperOrchestra	evidence	1.04
+Figures / tables / slides	Ar9av__PaperOrchestra	workflow	15.58
+Figures / tables / slides	Ar9av__PaperOrchestra	rhetoric	5.19
+Figures / tables / slides	Ar9av__PaperOrchestra	automation	12.46
+Figures / tables / slides	Ar9av__PaperOrchestra	venue	0.0
+Figures / tables / slides	Ar9av__PaperOrchestra	tool_api	10.38
+Figures / tables / slides	Boom5426__Nature-Paper-Skills	guardrail	9.38
+Figures / tables / slides	Boom5426__Nature-Paper-Skills	evidence	7.5
+Figures / tables / slides	Boom5426__Nature-Paper-Skills	workflow	4.38
+Figures / tables / slides	Boom5426__Nature-Paper-Skills	rhetoric	13.13
+Figures / tables / slides	Boom5426__Nature-Paper-Skills	automation	5.63
+Figures / tables / slides	Boom5426__Nature-Paper-Skills	venue	1.88
+Figures / tables / slides	Boom5426__Nature-Paper-Skills	tool_api	5.0
+Figures / tables / slides	K-Dense-AI__scientific-agent-skills	guardrail	3.53
+Figures / tables / slides	K-Dense-AI__scientific-agent-skills	evidence	3.53
+Figures / tables / slides	K-Dense-AI__scientific-agent-skills	workflow	8.24
+Figures / tables / slides	K-Dense-AI__scientific-agent-skills	rhetoric	5.49
+Figures / tables / slides	K-Dense-AI__scientific-agent-skills	automation	3.92
+Figures / tables / slides	K-Dense-AI__scientific-agent-skills	venue	5.1
+Figures / tables / slides	K-Dense-AI__scientific-agent-skills	tool_api	5.88
+Figures / tables / slides	Yuan1z0825__nature-skills	guardrail	9.49
+Figures / tables / slides	Yuan1z0825__nature-skills	evidence	1.9
+Figures / tables / slides	Yuan1z0825__nature-skills	workflow	1.9
+Figures / tables / slides	Yuan1z0825__nature-skills	rhetoric	0.0
+Figures / tables / slides	Yuan1z0825__nature-skills	automation	0.0
+Figures / tables / slides	Yuan1z0825__nature-skills	venue	26.57
+Figures / tables / slides	Yuan1z0825__nature-skills	tool_api	15.18
+Figures / tables / slides	lingzhi227__agent-research-skills	guardrail	4.67
+Figures / tables / slides	lingzhi227__agent-research-skills	evidence	2.8
+Figures / tables / slides	lingzhi227__agent-research-skills	workflow	11.2
+Figures / tables / slides	lingzhi227__agent-research-skills	rhetoric	4.67
+Figures / tables / slides	lingzhi227__agent-research-skills	automation	11.2
+Figures / tables / slides	lingzhi227__agent-research-skills	venue	0.93
+Figures / tables / slides	lingzhi227__agent-research-skills	tool_api	15.87
+Figures / tables / slides	wanshuiyin__Auto-claude-code-research-in-sleep	guardrail	3.44
+Figures / tables / slides	wanshuiyin__Auto-claude-code-research-in-sleep	evidence	3.15
+Figures / tables / slides	wanshuiyin__Auto-claude-code-research-in-sleep	workflow	10.89
+Figures / tables / slides	wanshuiyin__Auto-claude-code-research-in-sleep	rhetoric	4.87
+Figures / tables / slides	wanshuiyin__Auto-claude-code-research-in-sleep	automation	3.44
+Figures / tables / slides	wanshuiyin__Auto-claude-code-research-in-sleep	venue	5.73
+Figures / tables / slides	wanshuiyin__Auto-claude-code-research-in-sleep	tool_api	15.47
+Figures / tables / slides	ymx10086__ResearchClaw	guardrail	0.0
+Figures / tables / slides	ymx10086__ResearchClaw	evidence	0.0
+Figures / tables / slides	ymx10086__ResearchClaw	workflow	0.0
+Figures / tables / slides	ymx10086__ResearchClaw	rhetoric	0.0
+Figures / tables / slides	ymx10086__ResearchClaw	automation	0.0
+Figures / tables / slides	ymx10086__ResearchClaw	venue	0.0
+Figures / tables / slides	ymx10086__ResearchClaw	tool_api	0.0
+End-to-end pipeline / orchestration	Ar9av__PaperOrchestra	guardrail	7.01
+End-to-end pipeline / orchestration	Ar9av__PaperOrchestra	evidence	7.01
+End-to-end pipeline / orchestration	Ar9av__PaperOrchestra	workflow	31.18
+End-to-end pipeline / orchestration	Ar9av__PaperOrchestra	rhetoric	7.01
+End-to-end pipeline / orchestration	Ar9av__PaperOrchestra	automation	21.04
+End-to-end pipeline / orchestration	Ar9av__PaperOrchestra	venue	3.12
+End-to-end pipeline / orchestration	Ar9av__PaperOrchestra	tool_api	14.81
+End-to-end pipeline / orchestration	Boom5426__Nature-Paper-Skills	guardrail	5.48
+End-to-end pipeline / orchestration	Boom5426__Nature-Paper-Skills	evidence	18.26
+End-to-end pipeline / orchestration	Boom5426__Nature-Paper-Skills	workflow	9.13
+End-to-end pipeline / orchestration	Boom5426__Nature-Paper-Skills	rhetoric	10.96
+End-to-end pipeline / orchestration	Boom5426__Nature-Paper-Skills	automation	3.65
+End-to-end pipeline / orchestration	Boom5426__Nature-Paper-Skills	venue	22.83
+End-to-end pipeline / orchestration	Boom5426__Nature-Paper-Skills	tool_api	0.91
+End-to-end pipeline / orchestration	Imbad0202__academic-research-skills	guardrail	23.04
+End-to-end pipeline / orchestration	Imbad0202__academic-research-skills	evidence	21.65
+End-to-end pipeline / orchestration	Imbad0202__academic-research-skills	workflow	78.57
+End-to-end pipeline / orchestration	Imbad0202__academic-research-skills	rhetoric	1.11
+End-to-end pipeline / orchestration	Imbad0202__academic-research-skills	automation	6.66
+End-to-end pipeline / orchestration	Imbad0202__academic-research-skills	venue	2.22
+End-to-end pipeline / orchestration	Imbad0202__academic-research-skills	tool_api	4.72
+End-to-end pipeline / orchestration	lingzhi227__agent-research-skills	guardrail	13.5
+End-to-end pipeline / orchestration	lingzhi227__agent-research-skills	evidence	7.04
+End-to-end pipeline / orchestration	lingzhi227__agent-research-skills	workflow	43.43
+End-to-end pipeline / orchestration	lingzhi227__agent-research-skills	rhetoric	0.0
+End-to-end pipeline / orchestration	lingzhi227__agent-research-skills	automation	10.56
+End-to-end pipeline / orchestration	lingzhi227__agent-research-skills	venue	1.76
+End-to-end pipeline / orchestration	lingzhi227__agent-research-skills	tool_api	14.08
+End-to-end pipeline / orchestration	wanshuiyin__Auto-claude-code-research-in-sleep	guardrail	8.66
+End-to-end pipeline / orchestration	wanshuiyin__Auto-claude-code-research-in-sleep	evidence	8.42
+End-to-end pipeline / orchestration	wanshuiyin__Auto-claude-code-research-in-sleep	workflow	24.8
+End-to-end pipeline / orchestration	wanshuiyin__Auto-claude-code-research-in-sleep	rhetoric	4.45
+End-to-end pipeline / orchestration	wanshuiyin__Auto-claude-code-research-in-sleep	automation	4.91
+End-to-end pipeline / orchestration	wanshuiyin__Auto-claude-code-research-in-sleep	venue	8.66
+End-to-end pipeline / orchestration	wanshuiyin__Auto-claude-code-research-in-sleep	tool_api	9.83
+End-to-end pipeline / orchestration	ymx10086__ResearchClaw	guardrail	0.0
+End-to-end pipeline / orchestration	ymx10086__ResearchClaw	evidence	38.76
+End-to-end pipeline / orchestration	ymx10086__ResearchClaw	workflow	23.26
+End-to-end pipeline / orchestration	ymx10086__ResearchClaw	rhetoric	15.5
+End-to-end pipeline / orchestration	ymx10086__ResearchClaw	automation	0.0
+End-to-end pipeline / orchestration	ymx10086__ResearchClaw	venue	0.0
+End-to-end pipeline / orchestration	ymx10086__ResearchClaw	tool_api	0.0

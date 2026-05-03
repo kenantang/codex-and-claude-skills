@@ -1,0 +1,21 @@
+skill_name	duplicate_count	example_sources	collision_type	recommended_resolution
+literature-review	11	AI-4-Phi__PhilLit; K-Dense-AI__scientific-agent-skills; lingzhi227__agent-research-skills; jkitchin__skillz; kjgarza__marketplace-claude; ymx10086__ResearchClaw	Hard name collision and trigger collision	Do not install under one generic name; create source-scoped aliases such as phillit-literature-review and kdense-literature-review.
+scientific-writing	9	Boom5426__Nature-Paper-Skills; K-Dense-AI__scientific-agent-skills; jkitchin__skillz; kjgarza__marketplace-claude	Hard name collision and style-policy collision	Keep one generic default only if routed by domain; otherwise namespace as boom-scientific-writing and kdense-scientific-writing.
+latex-posters	8	HaykTarkhanyan__dst_research; K-Dense-AI mirrors; Sologa__codex-pipeline; pur3v4d3r__pur3-pkb-codebase	Mirror/derived duplicate	Choose one canonical implementation; keep mirrors inactive.
+citation-management	7	K-Dense-AI__scientific-agent-skills; lingzhi227__agent-research-skills; HaykTarkhanyan__dst_research; Sologa__codex-pipeline	Hard name collision and policy overlap	Choose one technical citation manager and keep stricter citation verifier skills under distinct names.
+scientific-critical-thinking	7	K-Dense-AI mirrors; HaykTarkhanyan__dst_research; kjgarza__marketplace-claude	Mirror/derived duplicate	Keep one canonical source; inactive archive for the rest.
+scholar-evaluation	7	K-Dense-AI mirrors; HaykTarkhanyan__dst_research; kjgarza__marketplace-claude	Mirror/derived duplicate	Keep one canonical source; avoid duplicate active triggers.
+venue-templates	6	K-Dense-AI mirrors; Sologa__codex-pipeline; pur3v4d3r__pur3-pkb-codebase	Mirror/derived duplicate	Keep selected venue templates; route Nature-specific work to Boom/Yuan first.
+research-lookup	6	K-Dense-AI mirrors; Sologa__codex-pipeline; HaykTarkhanyan__dst_research; pur3v4d3r__pur3-pkb-codebase	Mirror/derived duplicate with runtime dependencies	Keep one implementation and declare required CLIs/API keys.
+peer-review	6	K-Dense-AI mirrors; Sologa__codex-pipeline; HaykTarkhanyan__dst_research; pur3v4d3r__pur3-pkb-codebase	Name/trigger collision	Separate reviewer-side evaluation from author-side revision/rebuttal.
+scientific-schematics	6	K-Dense-AI mirrors; Sologa__codex-pipeline; HaykTarkhanyan__dst_research; pur3v4d3r__pur3-pkb-codebase	Mirror/derived duplicate	Keep one visual-generation path; do not let it override Nature restrained figure policies.
+scientific-slides	6	K-Dense-AI mirrors; Sologa__codex-pipeline; HaykTarkhanyan__dst_research; pur3v4d3r__pur3-pkb-codebase	Mirror/derived duplicate	Keep one slide generator and route academic presentations separately.
+generate-image	6	K-Dense-AI mirrors; Sologa__codex-pipeline; HaykTarkhanyan__dst_research; pur3v4d3r__pur3-pkb-codebase	Runtime/API conflict	Keep inactive unless image generation toolchain is available and user asks for images.
+research-paper-writing	2	Master-cai__Research-Paper-Writing-Skills; NousResearch__hermes-agent	Hard same-name semantic collision	Namespace as master-ml-paper-writing and nous-ml-paper-writing; choose by desired depth.
+paper-writing	3	wanshuiyin__Auto-claude-code-research-in-sleep host variants	Internal duplicate across host variants	Choose one host variant for the active environment.
+paper-plan	4	wanshuiyin__Auto-claude-code-research-in-sleep host variants	Internal duplicate across host variants	Choose one host variant; do not install all mirrors.
+paper-write	4	wanshuiyin__Auto-claude-code-research-in-sleep host variants	Internal duplicate across host variants	Choose one host variant; do not install all mirrors.
+paper-figure	4	wanshuiyin__Auto-claude-code-research-in-sleep host variants	Internal duplicate across host variants	Choose one host variant; do not install all mirrors.
+auto-review-loop	4	wanshuiyin__Auto-claude-code-research-in-sleep host variants	Internal duplicate across host variants	Choose one host variant; do not install all mirrors.
+novelty-check	4	wanshuiyin__Auto-claude-code-research-in-sleep host variants	Internal duplicate across host variants	Choose one host variant; do not install all mirrors.
+paper-review	3	ihmorol__unsw-nb15-handling-binary-multiclass-ids	Project-internal duplicates	Keep project-specific; avoid generic active install.

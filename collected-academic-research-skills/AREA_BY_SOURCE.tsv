@@ -1,0 +1,34 @@
+source	total_standard_skills	Figures / visualization / tables / slides	Citation / reference integrity	Peer review / rebuttal	Experiment / data analysis / statistics	Workflow / orchestration / project management	Literature search / review / synthesis	Manuscript writing / editing	Journal-specific / Nature manuscript work	Scientific tools / databases	Research ideation / planning	General academic research	Academic productivity / communication	top_areas
+Imbad0202__academic-research-skills	4	0	2	1	0	0	1	0	0	0	0	0	0	Citation / reference integrity=2; Peer review / rebuttal=1; Literature search / review / synthesis=1
+lingzhi227__agent-research-skills	31	9	10	2	2	1	5	2	0	0	0	0	0	Citation / reference integrity=10; Figures / visualization / tables / slides=9; Literature search / review / synthesis=5; Manuscript writing / editing=2
+bytedance__deer-flow	2	0	1	1	0	0	0	0	0	0	0	0	0	Citation / reference integrity=1; Peer review / rebuttal=1
+K-Dense-AI__claude-scientific-skills	135	70	19	3	19	11	7	2	0	3	1	0	0	Figures / visualization / tables / slides=70; Experiment / data analysis / statistics=19; Citation / reference integrity=19; Workflow / orchestration / project management=11
+K-Dense-AI__claude-scientific-writer	27	11	8	3	0	0	5	0	0	0	0	0	0	Figures / visualization / tables / slides=11; Citation / reference integrity=8; Literature search / review / synthesis=5; Peer review / rebuttal=3
+yananlong__codex-skills	10	1	1	6	0	0	2	0	0	0	0	0	0	Peer review / rebuttal=6; Literature search / review / synthesis=2; Citation / reference integrity=1; Figures / visualization / tables / slides=1
+Sologa__codex-pipeline	145	68	14	3	24	21	14	1	0	0	0	0	0	Figures / visualization / tables / slides=68; Experiment / data analysis / statistics=24; Workflow / orchestration / project management=21; Literature search / review / synthesis=14
+andrehuang__research-companion	1	0	0	0	0	0	0	1	0	0	0	0	0	Manuscript writing / editing=1
+wanshuiyin__Auto-claude-code-research-in-sleep	160	27	25	86	8	0	10	4	0	0	0	0	0	Peer review / rebuttal=86; Figures / visualization / tables / slides=27; Citation / reference integrity=25; Literature search / review / synthesis=10
+endigo__claude-skills	1	0	0	1	0	0	0	0	0	0	0	0	0	Peer review / rebuttal=1
+TerryTong-Git__AstraBashControl-backup	1	0	1	0	0	0	0	0	0	0	0	0	0	Citation / reference integrity=1
+joshuaroll__research-skills	4	1	1	0	0	1	0	1	0	0	0	0	0	Citation / reference integrity=1; Workflow / orchestration / project management=1; Figures / visualization / tables / slides=1; Manuscript writing / editing=1
+AI-4-Phi__PhilLit	2	0	0	0	0	0	2	0	0	0	0	0	0	Literature search / review / synthesis=2
+shubhamsaboo__awesome-llm-apps	3	1	1	0	0	0	1	0	0	0	0	0	0	Literature search / review / synthesis=1; Citation / reference integrity=1; Figures / visualization / tables / slides=1
+HaykTarkhanyan__dst_research	64	33	14	3	7	1	5	1	0	0	0	0	0	Figures / visualization / tables / slides=33; Citation / reference integrity=14; Experiment / data analysis / statistics=7; Literature search / review / synthesis=5
+jamditis__claude-skills-journalism	9	2	0	1	1	2	1	1	0	1	0	0	0	Figures / visualization / tables / slides=2; Workflow / orchestration / project management=2; Peer review / rebuttal=1; Literature search / review / synthesis=1
+flonat__claude-research	44	11	14	7	1	7	2	2	0	0	0	0	0	Citation / reference integrity=14; Figures / visualization / tables / slides=11; Peer review / rebuttal=7; Workflow / orchestration / project management=7
+chrisblattman__claudeblattman	0	0	0	0	0	0	0	0	0	0	0	0	0	non-standard only
+ymx10086__ResearchClaw	8	1	1	0	2	0	3	0	0	0	1	0	0	Literature search / review / synthesis=3; Experiment / data analysis / statistics=2; Citation / reference integrity=1; Figures / visualization / tables / slides=1
+Yuan1z0825__nature-skills	3	0	0	0	0	0	0	0	3	0	0	0	0	Journal-specific / Nature manuscript work=3
+Boom5426__Nature-Paper-Skills	17	0	0	0	0	0	0	0	17	0	0	0	0	Journal-specific / Nature manuscript work=17
+luwill__research-skills	3	1	1	0	0	0	1	0	0	0	0	0	0	Literature search / review / synthesis=1; Figures / visualization / tables / slides=1; Citation / reference integrity=1
+Master-cai__Research-Paper-Writing-Skills	1	0	0	1	0	0	0	0	0	0	0	0	0	Peer review / rebuttal=1
+kgraph57__paper-writer-skill	1	0	0	0	0	0	1	0	0	0	0	0	0	Literature search / review / synthesis=1
+NousResearch__hermes-agent	1	0	0	0	0	0	1	0	0	0	0	0	0	Literature search / review / synthesis=1
+Ar9av__PaperOrchestra	9	0	3	1	0	0	5	0	0	0	0	0	0	Literature search / review / synthesis=5; Citation / reference integrity=3; Peer review / rebuttal=1
+kesslerio__academic-deep-research-clawhub-skill	1	0	0	0	0	0	1	0	0	0	0	0	0	Literature search / review / synthesis=1
+rand__cc-polymath	26	5	0	1	0	14	1	3	0	0	1	0	1	Workflow / orchestration / project management=14; Figures / visualization / tables / slides=5; Manuscript writing / editing=3; Academic productivity / communication=1
+pur3v4d3r__pur3-pkb-codebase	163	68	17	5	29	18	14	1	0	9	1	1	0	Figures / visualization / tables / slides=68; Experiment / data analysis / statistics=29; Workflow / orchestration / project management=18; Citation / reference integrity=17
+kjgarza__marketplace-claude	8	2	1	1	1	0	3	0	0	0	0	0	0	Literature search / review / synthesis=3; Figures / visualization / tables / slides=2; Experiment / data analysis / statistics=1; Peer review / rebuttal=1
+jkitchin__skillz	44	13	5	1	6	12	1	1	0	3	2	0	0	Figures / visualization / tables / slides=13; Workflow / orchestration / project management=12; Experiment / data analysis / statistics=6; Citation / reference integrity=5
+ihmorol__unsw-nb15-handling-binary-multiclass-ids	3	0	0	3	0	0	0	0	0	0	0	0	0	Peer review / rebuttal=3
+K-Dense-AI__scientific-agent-skills	135	70	19	3	19	14	7	2	0	0	1	0	0	Figures / visualization / tables / slides=70; Experiment / data analysis / statistics=19; Citation / reference integrity=19; Workflow / orchestration / project management=14

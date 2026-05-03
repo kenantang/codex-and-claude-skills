@@ -1,0 +1,133 @@
+# ==============================================================================
+# 1. CORE USER ARTIFACTS (The "Codebase Pack" Rule)
+# ==============================================================================
+# Matches "project-codebase-pack.md", "lib-codebase-pack.md", etc.
+*codebase-pack.md
+# Preserving your existing folder rule for backward compatibility
+codebase-packs/
+
+# ==============================================================================
+# 2. OPERATING SYSTEM & SYSTEM JUNK
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.trash/
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.directory
+*~
+
+# ==============================================================================
+# 3. HEAVY MEDIA (Text-Only Mode)
+# ==============================================================================
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.mp4
+*.mov
+*.zip
+*.recording
+*.webm
+*.mp3
+*.wav
+*.m4a
+
+# ==============================================================================
+# 4. ASSET FOLDERS
+# ==============================================================================
+Attachments/
+Assets/
+Media/
+
+# ==============================================================================
+# 5. OBSIDIAN INTERNALS
+# ==============================================================================
+# Ignore session/workspace (active windows state)
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/access.json
+.obsidian/daily_notes.json
+
+# KEEP core settings (so you save your hotkeys/theme/plugins)
+!.obsidian/config
+!.obsidian/plugins/
+!.obsidian/snippets/
+!.obsidian/appearance.json
+!.obsidian/hotkeys.json
+
+# ==============================================================================
+# 6. AI & SMART CONNECTIONS (Ironclad Ignore)
+# ==============================================================================
+.smart-env/
+.smart-connections/
+sc-cache/
+.repomix/output.md
+
+# Vector and embedding files
+**/*.ajson
+**/*embeddings.json
+**/*embeddings.bin
+
+# ==============================================================================
+# 7. DEVELOPMENT HYGIENE (Best Practices)
+# ==============================================================================
+# IDE Settings (VS Code / JetBrains)
+.vscode/
+.idea/
+*.iws
+*.iml
+
+# Python (Common in Obsidian scripting/automation)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Node.js (Common in Plugin development)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# ==============================================================================
+# 8. SECURITY & LOGS
+# ==============================================================================
+# Secrets - NEVER COMMIT THESE
+.env
+.env.local
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# General Logs
+*.log
+*.tmp
+*.temp
+# ==============================================================================
+# REPORT-EXTRACTION PIPELINE — operational artifacts (regenerable)
+# Added 2026-04-20 — see pkb-scripting-architect recommendations
+# ==============================================================================
+# Python bytecode caches throughout 99-scripts/
+99-scripts/**/__pycache__/
+99-scripts/**/*.pyc
+
+# Pipeline run reports — keep latest 5 manually; older runs are noise
+99-scripts/report-extraction-to-permanent-notes-building/_pipeline-output/logs/
+99-scripts/report-extraction-to-permanent-notes-building/_pipeline-output/pipeline-run-*.json
+
+# Extraction batch JSON — regenerable from source reports via pkb_extractor.py
+999-report-organizing/_extractor-output/
+
+# Audit reports (markdown) — keep latest manually, older are stale
+999-report-organizing/_permanent-notes/_audit-report-2026-0[1-3]-*.md
+
+# Fixer/checker test outputs
+99-scripts/test-output/
