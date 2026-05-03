@@ -1,14 +1,14 @@
 {
   "summary": {
-    "total_files_read": 10503,
-    "collection_files_read": 10471,
+    "total_files_read": 10565,
+    "collection_files_read": 10472,
     "source_files_read": 10429,
-    "bytes_read": 264541185,
+    "bytes_read": 264866524,
     "standard_skill_files": 1066,
     "source_directories": 33,
     "tsv_files_validated": 24,
     "duplicate_skill_names_observed": 242,
-    "nul_byte_files_detected": 72,
+    "nul_byte_files_detected": 127,
     "passes": 41,
     "notes": 2,
     "failures": 0
@@ -17,17 +17,17 @@
     {
       "name": "full-tree read",
       "status": "PASS",
-      "detail": "read 10503 files, 264,541,185 bytes"
+      "detail": "read 10565 files, 264,866,524 bytes"
     },
     {
       "name": "zero-byte files",
       "status": "NOTE",
-      "detail": "16 zero-byte files found; expected categories include .gitkeep markers, empty __init__.py files, and upstream placeholders"
+      "detail": "15 zero-byte files found; expected categories include .gitkeep markers, empty __init__.py files, and upstream placeholders"
     },
     {
       "name": "binary/NUL-byte files",
       "status": "NOTE",
-      "detail": "72 files contain NUL bytes; treated as binary/support artifacts"
+      "detail": "127 files contain NUL bytes; treated as binary/support artifacts"
     },
     {
       "name": "UTF-8 text files",
@@ -231,16 +231,16 @@
     }
   ],
   "selected_hashes": {
-    "README.md": "4da7e01945221e04a249462c55c5364661faf2dfc84eb4ad6c6541833a0c5c40",
-    "collected-academic-research-skills/README.md": "a4b260c06eb29a468ef5d23d6304f2bcffb13613e9aec535bf9a405e4b625aed",
+    "README.md": "5b14075a06c3f16181ad19eb368c0c2ade35cdbfe6b16b489a8aa1aa83f7af7b",
+    "collected-academic-research-skills/README.md": "506f0fe530fd08d4045c5e2ddc7cd413cf40d93860536824572041f8ad78883a",
     "collected-academic-research-skills/ANALYSIS.md": "91ca1caa662925b77273dad96deeaa4a67c9b9ddf2c588512f3adfa457742e5d",
     "collected-academic-research-skills/SKILLSET_SPECTRUMS.md": "cb38463d43862bb8972ef6b49ae5f388f06538ca13ec167a8b1311d8df3ed3ae",
     "collected-academic-research-skills/TASK_TREATMENT_AND_STYLE_COMPARISON.md": "2c088c71e31f5dc2257ab67fb78a11e9de344a334c02a5bf1f5f3cad495831b5",
     "collected-academic-research-skills/WORKFLOW_ORDER_ANALYSIS.md": "5949747a019e2fb418e6206bdbb57849a81c258ce6a0fe506aa38de8166430eb",
     "collected-academic-research-skills/MERGE_COMPATIBILITY_ANALYSIS.md": "07d864648873523e477b2df707831915ac9a0ab9a55b19de532144109bf4cea9",
     "collected-academic-research-skills/FINAL_AUDIT_REPORT.md": "1ced1df1c95bf9b990217df416d99ddeb7f274f09342da932a8fbb192f41b94a",
-    "collected-academic-research-skills/visualizations/index.html": "4f69c669ac62f51d8538ac5874a5561fb4ebe644e7eefb5e8f816d2cfcc6f3ec",
-    "collected-academic-research-skills/scripts/generate_visual_dashboard.py": "75e3e87a792ce72b4b14c04659100d783e0835d7474cecc69e8700c9c778b268",
+    "collected-academic-research-skills/visualizations/index.html": "131baaf046da5de1a694ddfbf7a9930d21e680bd1b6656beb52b95c9f4af9f64",
+    "collected-academic-research-skills/scripts/generate_visual_dashboard.py": "8e9ee2c1c62753fd3ab52efae04a9799829a923d9cde50302a75dd89fe5432c7",
     "collected-academic-research-skills/scripts/final_quality_check.py": "fa89ba0a0b5c1d38ca883bf87e415b7f7d7cb192544f8396792656288b6074ad"
   }
 }

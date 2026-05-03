@@ -38,7 +38,7 @@ Main audit tables:
 - `MERGE_CONFLICT_MATRIX.tsv` - likely merge conflicts by severity with mitigation strategies.
 - `MERGE_COVERAGE_PLAN.tsv` - area coverage, merge risks, recommended roles, and representative sources.
 - `MERGE_CANONICAL_ROUTING.tsv` - suggested primary/default sources by user intent and sources to avoid running together.
-- `visualizations/index.html` - standalone interactive dashboard with selection map, strength matrix, coverage heatmap, similarity map, task style axes, workflow/routing views, and merge-risk snapshot.
+- `visualizations/index.html` - standalone guided dashboard with a landing snapshot, linear progress bar, shortlist map, quality evidence, coverage comparison, wording/style view, workflow-order view, and merge-safety step.
 - `scripts/generate_visual_dashboard.py` - reproducible generator for the visual dashboard.
 - `FINAL_AUDIT_REPORT.md` - final human-readable QA summary.
 - `FINAL_AUDIT_CHECKS.json` - machine-readable full-tree check output.
@@ -61,7 +61,7 @@ For workflow-order comparison, use `WORKFLOW_ORDER_ANALYSIS.md`. It answers whic
 
 For merge planning, use `MERGE_COMPATIBILITY_ANALYSIS.md`. It answers whether a flat merge is safe, where skills would conflict, which sources should be treated as primary defaults versus support libraries, and what routing rules would make a merged stack more coherent.
 
-For visual exploration, open `visualizations/index.html`. It is generated from the analysis TSVs and does not activate or run any collected skill.
+For visual exploration, open `visualizations/index.html`. It is generated from the analysis TSVs, uses blue/grey interactive plots with legend-hover highlighting on the dense maps, and does not activate or run any collected skill.
 
 For the final wrap-up QA pass, read `FINAL_AUDIT_REPORT.md`; the detailed machine-readable check output is `FINAL_AUDIT_CHECKS.json`.
 
