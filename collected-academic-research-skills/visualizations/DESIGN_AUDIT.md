@@ -1,6 +1,6 @@
-# Guided Dashboard Design Audit
+# Visual Atlas And Metric Guide Design Audit
 
-This audit was created after the dashboard moved from a broad exploratory atlas to a linear guided experience. The current goal is not to expose every view immediately; it is to help a new reader enter the collection calmly while preserving expert drill-down.
+This audit was created after the main visualization moved from a broad exploratory dashboard to a linear guided Visual Atlas, with a separate step-wise Metric Guide for score definitions and worked examples. The current goal is not to expose every view immediately; it is to help a new reader enter the collection calmly while preserving expert drill-down.
 
 ## External Design References
 
@@ -69,19 +69,28 @@ Wording and workflow order now occupy separate guide steps. The wording step sta
 
 ### 9. Keep The Palette Calm But Interactive
 
-The dashboard now uses only blue and grey tones. This avoids success/failure color judgments that can make heuristic scores feel more certain than they are. Because blue clusters can become hard to distinguish, Step 3 and Step 8 add legend-hover highlighting: hovering a legend item emphasizes matching dots while fading unrelated marks.
+The Visual Atlas and Metric Guide now use only blue and grey tones. This avoids success/failure color judgments that can make formula scores feel more certain than they are. Because blue clusters can become hard to distinguish, Step 3 and Step 8 add legend-hover highlighting: hovering a legend item emphasizes matching dots while fading unrelated marks.
 
 ### 10. Close The Loop
 
 The final step now uses "Start again" instead of a dead-end finish button. This makes the guide reusable for a second task, a different lane, or a filtered shortlist.
 
+### 11. Keep Cross-Page Chrome Consistent
+
+The Visual Atlas and Metric Guide now share the same top-level site title, top-right navigation button style, landing title scale, copy style, primary/secondary button treatment, snapshot statistics, and mobile wrapping rules. Page-specific naming lives in the hero text and navigation target, not in a split brand label.
+
+### 12. Reset Reading Position Between Metric Steps
+
+The Metric Guide is also linear. Its `Next` button advances one layer of the metric explanation and scrolls the new step back to the top of the page, so readers do not land halfway down a newly revealed section after reading a long previous card.
+
 ## Remaining Risks
 
 - Hover definitions are less discoverable on touch devices; a future pass should add a tap-friendly metric glossary button.
-- The quality score is still a heuristic and must not be visually treated as a definitive ranking.
+- The quality score is still a triage formula and must not be visually treated as a definitive ranking or benchmark result.
 - The landing KPIs update when filters change, which is useful but may be surprising if users forget they changed optional filters.
 - The collection includes mirrors and overlapping repositories, so source counts can overstate independent design diversity.
 - The page is standalone and resilient, but it does not yet preserve a chosen shortlist in the URL or export a reader's comparison state.
+- The Visual Atlas and Metric Guide intentionally duplicate a small amount of landing-page structure so they can remain standalone HTML files; future CSS extraction would reduce drift risk if the project grows.
 
 ## Next Recommended Improvements
 

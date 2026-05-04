@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metric Guide For Academic Skill Sets</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --paper: #ffffff;
+      --soft: #edf2f8;
+      --ink: #172033;
+      --muted: #5d6d82;
+      --line: #d5deea;
+      --line-strong: #cbd5e1;
+      --accent: #1f5f99;
+      --blue: var(--accent);
+      --blue-deep: #26374d;
+      --blue-mid: #456f9d;
+      --blue-soft: #e7eef7;
+      --shadow: 0 16px 45px rgba(27, 31, 35, 0.08);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 28px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(244, 247, 251, 0.94);
+      color: var(--ink);
+      backdrop-filter: blur(16px);
+    }
+    .site-title { min-width: 0; color: var(--blue-deep); font-size: 15px; font-weight: 850; overflow-wrap: anywhere; }
+    nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; font-size: 13px; font-weight: 850; }
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 34px;
+      padding: 7px 11px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--accent);
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(27,31,35,0.06);
+    }
+    .nav-link:hover { border-color: #aebccd; text-decoration: none; }
+    .shell { max-width: 1160px; margin: 0 auto; padding: 0 0 84px; }
+    body.landing-mode .metric-progress,
+    body.landing-mode .guide-actions { display: none; }
+    .metric-progress {
+      position: sticky;
+      top: 0;
+      z-index: 9;
+      padding: 12px 0 18px;
+      background: linear-gradient(to bottom, var(--bg) 86%, rgba(244,247,251,0));
+    }
+    .progress-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 850;
+    }
+    .progress-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #e1e7ef;
+      overflow: hidden;
+    }
+    .progress-fill {
+      width: 0;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--blue);
+      transition: width 180ms ease;
+    }
+    .step-labels {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 10px;
+    }
+    .step-label {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      overflow: hidden;
+      text-indent: -999px;
+    }
+    .step-label.active { background: var(--blue); }
+    .guide-step { display: none; }
+    .guide-step.active { display: block; }
+    .guide-step.section { margin-top: 0; }
+    .guide-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .step-status {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 850;
+      text-align: center;
+      padding: 6px 10px;
+      border: 1px solid rgba(213,222,234,0.78);
+      border-radius: 999px;
+      background: rgba(244,247,251,0.88);
+    }
+    .landing-stage {
+      display: grid;
+      grid-template-columns: minmax(360px, 0.92fr) minmax(360px, 0.72fr);
+      gap: clamp(42px, 7vw, 96px);
+      align-items: center;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: clamp(54px, 8vh, 86px) 0 clamp(60px, 9vh, 104px);
+      min-height: 0;
+    }
+    .landing-stage > * { min-width: 0; }
+    .landing-eyebrow { color: #617084; font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: 0; margin: 0 0 10px; }
+    .landing-title { margin: 0; max-width: 620px; font-size: clamp(42px, 5vw, 64px); line-height: 1.02; letter-spacing: 0; overflow-wrap: anywhere; }
+    .landing-copy { margin: 18px 0 0; max-width: 520px; color: #536173; font-size: 17px; line-height: 1.5; }
+    .landing-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 15px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--blue-deep);
+      font: inherit;
+      font-weight: 850;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .button.primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 10px 22px rgba(31,95,153,0.16); }
+    .button.secondary { color: var(--accent); box-shadow: 0 8px 22px rgba(27,31,35,0.08); }
+    .button:hover { border-color: #aebccd; text-decoration: none; }
+    .button.primary:hover { border-color: var(--accent); }
+    .snapshot {
+      margin: 0;
+      border-top: 3px solid var(--blue);
+      padding-top: 24px;
+      align-self: center;
+    }
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px 38px;
+    }
+    .snapshot-title {
+      grid-column: 1 / -1;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 900;
+      margin: 0 0 8px;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+    .stat-item { padding: 0; border-left: 0; }
+    .stat-value { font-size: clamp(38px, 5vw, 58px); font-weight: 850; line-height: 0.95; }
+    .stat-label { margin-top: 8px; color: var(--muted); font-size: 12px; font-weight: 850; line-height: 1.28; }
+    .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 34px; }
+    .principle, .metric-card, .workbook-row {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .principle { padding: 18px; min-height: 126px; }
+    .principle b { display: block; margin-bottom: 8px; color: var(--blue-deep); }
+    .principle p, .metric-card p, .workbook-body p { color: var(--muted); }
+    .section { margin-top: 74px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 0.45fr); gap: 30px; align-items: end; margin-bottom: 22px; }
+    .eyebrow { color: var(--muted); font-size: 12px; font-weight: 850; text-transform: uppercase; }
+    h2 { margin: 8px 0 0; font-size: 31px; line-height: 1.1; }
+    .section-head p { margin: 10px 0 0; color: var(--muted); }
+    .section-note { background: var(--blue-soft); border: 1px solid #d7e2ef; border-radius: 8px; padding: 15px 16px; color: var(--blue-deep); font-weight: 750; font-size: 13px; }
+    .metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+    .metric-card { min-height: 430px; padding: 18px; display: flex; flex-direction: column; }
+    .metric-top { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+    .pill { display: inline-flex; min-height: 24px; align-items: center; padding: 4px 9px; border-radius: 999px; background: var(--blue-soft); color: var(--blue-deep); font-size: 11px; font-weight: 850; text-transform: uppercase; }
+    .scale { color: var(--muted); font-size: 12px; font-weight: 850; }
+    h3 { margin: 12px 0 8px; font-size: 21px; line-height: 1.2; }
+    .bar { height: 9px; background: #edf2f8; border-radius: 999px; overflow: hidden; margin: 14px 0; }
+    .bar span { display: block; height: 100%; background: linear-gradient(90deg, #7898ba, #1f5f99); }
+    .score-readout { display: flex; align-items: baseline; gap: 8px; color: var(--muted); }
+    .score-readout b { color: var(--ink); font-size: 24px; }
+    .excerpt-block { margin-top: 14px; padding: 13px; background: var(--soft); border-left: 4px solid var(--blue); border-radius: 0 8px 8px 0; }
+    .excerpt-label, .calc-note { color: var(--muted); font-size: 11px; font-weight: 850; text-transform: uppercase; }
+    blockquote { margin: 8px 0; color: var(--blue-deep); font-weight: 750; }
+    mark { background: #d7e2ef; color: var(--ink); border-radius: 4px; padding: 0 3px; }
+    .density-calc { display: grid; grid-template-columns: minmax(108px, 0.56fr) minmax(0, 1fr); gap: 10px; align-items: stretch; margin-top: 14px; padding: 12px; background: var(--blue-soft); border-radius: 8px; color: var(--blue-deep); }
+    .density-result { display: grid; align-content: center; gap: 2px; padding-right: 10px; border-right: 1px solid #cbd9e8; }
+    .density-result b { color: var(--ink); font-size: 24px; line-height: 1; }
+    .density-result span, .density-inputs span { color: var(--muted); font-size: 12px; font-weight: 850; }
+    .density-inputs { display: grid; gap: 6px; align-content: center; }
+    .density-inputs b { color: var(--ink); font-size: 13px; }
+    .formula { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto auto; gap: 7px; align-items: center; margin-top: 14px; padding: 11px; background: var(--blue-soft); border-radius: 8px; color: var(--blue-deep); font-size: 13px; font-weight: 850; }
+    .formula b { justify-self: end; font-size: 16px; }
+    .formula-wide { display: grid; gap: 10px; margin-top: 14px; padding: 12px; background: var(--blue-soft); border-radius: 8px; color: var(--blue-deep); }
+    .formula-wide > div:first-child { display: grid; gap: 4px; }
+    .formula-wide span { color: var(--muted); font-size: 11px; font-weight: 850; text-transform: uppercase; }
+    .formula-wide code { display: block; white-space: normal; overflow-wrap: anywhere; font-size: 12px; color: var(--ink); }
+    .formula-wide strong { margin-left: 8px; color: var(--muted); font-size: 12px; }
+    .formula-example { display: grid; gap: 4px; padding-top: 10px; border-top: 1px solid #cbd9e8; }
+    .formula-example b { color: var(--ink); overflow-wrap: anywhere; }
+    .formula-example div { display: flex; flex-wrap: wrap; gap: 7px; }
+    .formula-example strong { display: inline-flex; margin: 0; padding: 3px 7px; border-radius: 999px; background: var(--paper); color: var(--blue-deep); font-size: 12px; }
+    .component-list { display: grid; gap: 6px; margin-top: 4px; }
+    .component-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 7px 9px; border-radius: 7px; background: rgba(255,255,255,0.62); }
+    .component-row span { color: var(--muted); font-size: 11px; font-weight: 850; text-transform: none; overflow-wrap: anywhere; }
+    .component-row b { color: var(--ink); font-size: 12px; white-space: nowrap; }
+    .term-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .term-row span { border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; color: var(--blue-deep); background: var(--paper); font-size: 12px; font-weight: 750; }
+    .score-distribution { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin: 14px 0; }
+    .score-distribution span { min-height: 50px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 8px; color: #172033; font-size: 11px; font-weight: 850; text-transform: uppercase; }
+    .score-distribution b { color: var(--ink); font-size: 18px; line-height: 1; }
+    .score-level-1 { background: #eef3f8; }
+    .score-level-2 { background: #dfe9f4; }
+    .score-level-3 { background: #cbdced; }
+    .score-level-4 { background: #a9c4df; }
+    .score-level-5 { background: #7fa5c9; }
+    .scale-guide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
+    .scale-guide div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: start; padding: 10px; border-radius: 8px; background: var(--soft); }
+    .scale-guide b { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--blue-soft); color: var(--blue-deep); }
+    .scale-guide span { color: var(--muted); font-size: 12px; line-height: 1.35; }
+    .method-evidence { padding: 12px; background: var(--soft); border-radius: 8px; }
+    .rubric-table { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 13px; }
+    .rubric-table th, .rubric-table td { padding: 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+    .rubric-table th { width: 34px; color: var(--blue-deep); text-align: left; }
+    .snapshot-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+    .mini-source { padding: 12px; background: var(--soft); border-radius: 8px; min-width: 0; }
+    .mini-source span { display: block; color: var(--muted); font-size: 11px; font-weight: 850; text-transform: uppercase; }
+    .mini-source b { display: block; margin-top: 4px; color: var(--blue-deep); overflow-wrap: anywhere; }
+    .mini-source strong { display: block; margin-top: 6px; font-size: 20px; }
+    .mini-source p { margin: 5px 0 0; font-size: 12px; }
+    details { margin-top: 12px; }
+    summary { cursor: pointer; font-weight: 850; color: var(--blue-deep); }
+    .caveat { margin-top: auto; padding-top: 14px; font-size: 13px; }
+    .big-number { margin: 16px 0 6px; font-size: 46px; line-height: 1; font-weight: 900; color: var(--ink); }
+    .workbook-list { display: grid; gap: 10px; }
+    .workbook-row { overflow: hidden; }
+    .workbook-row summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) auto; gap: 14px; align-items: center; padding: 14px 16px; }
+    .workbook-row summary b { overflow-wrap: anywhere; }
+    .workbook-row summary span { color: var(--muted); font-size: 13px; }
+    .workbook-row summary strong { color: var(--blue-deep); font-size: 13px; white-space: nowrap; }
+    .workbook-body { padding: 0 16px 16px; }
+    .axis-bars { display: grid; gap: 7px; margin-top: 12px; }
+    .axis-bar { display: grid; grid-template-columns: 90px minmax(0, 1fr) 48px; gap: 10px; align-items: center; font-size: 12px; color: var(--muted); }
+    .axis-bar div { height: 8px; background: #edf2f8; border-radius: 999px; overflow: hidden; }
+    .axis-bar i { display: block; height: 100%; background: #456f9d; border-radius: 999px; }
+    footer { margin-top: 70px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    @media (max-width: 880px) {
+      html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+      .topbar { align-items: flex-start; flex-direction: column; padding: 13px 18px; }
+      .site-title { width: 100%; }
+      nav { width: 100%; justify-content: flex-start; gap: 10px 14px; }
+      .shell { padding: 0 14px 64px; }
+      .landing-stage, .section-head, .principles, .stat-strip { grid-template-columns: 1fr; }
+      .landing-stage {
+        padding: 36px 0 54px;
+        gap: 34px;
+      }
+      .landing-stage > *,
+      .landing-title,
+      .landing-copy {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+      }
+      .shell, .guide-step, .section, .section-head, .section-head > div, .metric-card, .section-note {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+      }
+      h2, h3, .section-head p, .section-note, .metric-card p, blockquote, .density-calc, .formula, .formula-wide, .component-row, .mini-source {
+        overflow-wrap: anywhere;
+      }
+      .snapshot { width: 100%; max-width: 100%; }
+      .landing-title { font-size: clamp(36px, 11vw, 44px); }
+      .landing-title { width: min(100%, 14ch); max-width: 14ch; }
+      .landing-copy { width: min(100%, 34ch); max-width: 34ch; }
+    }
+    @media (max-width: 540px) {
+      :root { --mobile-content: min(354px, calc(100vw - 36px)); }
+      nav { display: flex; font-size: 12px; gap: 7px 10px; }
+      nav a { min-width: 0; overflow-wrap: anywhere; }
+      .landing-stage > div, .landing-copy, .landing-title, .landing-actions { width: var(--mobile-content); max-width: var(--mobile-content); }
+      .metric-progress, .section, .section-head, .section-note, .metric-grid, .workbook-list, .guide-actions, footer {
+        width: var(--mobile-content);
+        max-width: var(--mobile-content);
+      }
+      h2 { max-width: 13ch; font-size: 29px; }
+      .section-head p { max-width: 34ch; }
+      .section-note { font-size: 12px; }
+      .landing-actions { flex-direction: column; }
+      .button { width: 100%; }
+      .stat-strip, .snapshot-row { grid-template-columns: 1fr; }
+      .metric-grid { grid-template-columns: 1fr; }
+      .metric-top { display: grid; grid-template-columns: 1fr; gap: 6px; align-items: start; }
+      .metric-card { padding: 17px; }
+      .workbook-row summary { grid-template-columns: 1fr; }
+      .density-calc { grid-template-columns: 1fr; }
+      .density-result { padding-right: 0; padding-bottom: 9px; border-right: 0; border-bottom: 1px solid #cbd9e8; }
+      .component-row { grid-template-columns: 1fr; gap: 3px; }
+      .component-row b { white-space: normal; }
+      .scale-guide { grid-template-columns: 1fr; }
+      .formula { grid-template-columns: 1fr; }
+      .formula b { justify-self: start; }
+    }
+  </style>
+</head>
+<body class="landing-mode">
+  <header class="topbar">
+    <div class="site-title">Academic Research Skills</div>
+    <nav>
+      <a class="nav-link" href="index.html">Visual Atlas</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <div class="metric-progress" aria-label="Metric Guide progress">
+      <div class="progress-top">
+        <span id="progressTitle">Start with raw text</span>
+        <span id="progressCount">Step 1 of 5</span>
+      </div>
+      <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+      <div id="stepLabels" class="step-labels"></div>
+    </div>
+
+    <section class="guide-step landing-step active" data-step-title="Start with raw text">
+      <div class="landing-stage">
+        <div>
+          <p class="landing-eyebrow">Evidence-facing Metric Guide</p>
+          <h1 class="landing-title">Follow the metric pipeline.</h1>
+          <p class="landing-copy">Start with the words counted in skill files, then move through excerpts, formula components, score scales, and repository context. Each step reveals one layer of the measurement logic.</p>
+          <div class="landing-actions">
+            <button class="button primary" id="metricStart" type="button">Start with word stats</button>
+            <a class="button secondary" href="index.html">Back to visual atlas</a>
+          </div>
+        </div>
+        <aside class="snapshot">
+          <p class="snapshot-title">Metric snapshot</p>
+          <div class="stat-strip">
+            <div class="stat-item"><div class="stat-value">7</div><div class="stat-label">keyword-density axes</div></div>
+            <div class="stat-item"><div class="stat-value">7</div><div class="stat-label">formula dimensions</div></div>
+            <div class="stat-item"><div class="stat-value">33</div><div class="stat-label">source skill sets</div></div>
+            <div class="stat-item"><div class="stat-value">28</div><div class="stat-label">explained signals</div></div>
+          </div>
+        </aside>
+      </div>
+      <div class="principles">
+        <article class="principle"><b>Word stats come first.</b><p>Keyword-family hits are normalized by word count so short and long skill files can be compared.</p></article>
+        <article class="principle"><b>Formula scores build on those signals.</b><p>Grounding, depth, validation, specificity, and caution combine cue densities with file, support, and repository fields.</p></article>
+        <article class="principle"><b>Context stays separate.</b><p>Stars, issues, pull requests, and update recency help triage, but they are not proof of research quality.</p></article>
+      </div>
+    </section>
+
+    <section id="density" class="section guide-step" data-step-title="Count words and cues">
+      <div class="section-head">
+        <div><div class="eyebrow">Step 1</div><h2>Count words and cue families</h2><p>These cards pull real text from representative skill files. The highlighted words show the kind of cues counted by each style axis.</p></div>
+        <div class="section-note">Density is shown as keyword-family hits per 1,000 analyzed words.</div>
+      </div>
+      <div class="metric-grid"><article class="metric-card"><div class="metric-top"><span class="pill">keyword density</span><span class="scale">hits / 1k words</span></div><h3>Guardrail language</h3><p>Keyword density for constraints such as must, never, avoid, required, and similar instruction terms.</p><div class="density-calc"><div class="density-result"><b>23.04</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>83</b> keyword-family hits</span><span><b>3,602</b> words analyzed</span></div></div><div class="excerpt-block"><div class="excerpt-label">actual source text with matched terms highlighted</div><blockquote>review submission 100 reference and data verification <mark>must</mark> pass 3 Two-stage review First full review post-revision focused verification review 4 Final integrity</blockquote><div class="calc-note">sources/Imbad0202__academic-research-skills/academic-pipeline/SKILL.md · 43 keyword-family hits in the representative file</div></div><div class="term-row"><span>must</span><span>never</span><span>always</span><span>required</span><span>avoid</span><span>do not</span><span>cannot</span><span>should</span></div><p class="caveat"><b>Caveat:</b> Reproducible keyword-family density per 1,000 words. It indicates style emphasis, not whether the guardrails are correct.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">keyword density</span><span class="scale">hits / 1k words</span></div><h3>Evidence language</h3><p>Keyword density for claims, citations, verification, references, DOI, evidence, and related terms.</p><div class="density-calc"><div class="density-result"><b>94.21</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>70</b> keyword-family hits</span><span><b>743</b> words analyzed</span></div></div><div class="excerpt-block"><div class="excerpt-label">actual source text with matched terms highlighted</div><blockquote>name <mark>citation</mark>-verifier description Use when checking manuscript <mark>citations</mark> bibliography hygiene <mark>DOI</mark> or PMID completeness placeholder references or BibTeX consistency before submission or</blockquote><div class="calc-note">sources/Boom5426__Nature-Paper-Skills/skills/core/citation-verifier/SKILL.md · 31 keyword-family hits in the representative file</div></div><div class="term-row"><span>evidence</span><span>citation</span><span>citations</span><span>doi</span><span>verify</span><span>verified</span><span>reference</span><span>claim</span></div><p class="caveat"><b>Caveat:</b> Reproducible keyword-family density. It can miss implicit evidence practices and can overcount repeated boilerplate.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">keyword density</span><span class="scale">hits / 1k words</span></div><h3>Workflow language</h3><p>Keyword density for phases, steps, stages, plans, checkpoints, and process sequencing.</p><div class="density-calc"><div class="density-result"><b>78.57</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>283</b> keyword-family hits</span><span><b>3,602</b> words analyzed</span></div></div><div class="excerpt-block"><div class="excerpt-label">actual source text with matched terms highlighted</div><blockquote>name academic-<mark>pipeline</mark> description Orchestrator for the full academic research <mark>pipeline</mark> research write integrity check review revise re-review re-revise final integrity check finalize</blockquote><div class="calc-note">sources/Imbad0202__academic-research-skills/academic-pipeline/SKILL.md · 296 keyword-family hits in the representative file</div></div><div class="term-row"><span>phase</span><span>step</span><span>stage</span><span>workflow</span><span>checkpoint</span><span>gate</span><span>pipeline</span><span>sequence</span></div><p class="caveat"><b>Caveat:</b> High workflow density can mean useful structure or verbose process scaffolding.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">keyword density</span><span class="scale">hits / 1k words</span></div><h3>Rhetoric/prose language</h3><p>Keyword density for narrative, argument, clarity, audience, prose, and related writing-style terms.</p><div class="density-calc"><div class="density-result"><b>76.40</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>45</b> keyword-family hits</span><span><b>589</b> words analyzed</span></div></div><div class="excerpt-block"><div class="excerpt-label">actual source text with matched terms highlighted</div><blockquote>rewrite a research paper into a reviewer-friendly high-<mark>clarity</mark> draft Prioritize first-impression quality figures/tables/layout logical flow and evidence-backed claims Core Workflow 1 Clarify</blockquote><div class="calc-note">sources/Master-cai__Research-Paper-Writing-Skills/research-paper-writing/SKILL.md · 8 keyword-family hits in the representative file</div></div><div class="term-row"><span>narrative</span><span>argument</span><span>clarity</span><span>audience</span><span>prose</span><span>story</span><span>reader</span><span>rhetoric</span></div><p class="caveat"><b>Caveat:</b> A low score does not mean poor writing quality; some operational skills intentionally avoid prose coaching.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">keyword density</span><span class="scale">hits / 1k words</span></div><h3>Automation language</h3><p>Keyword density for agents, scripts, tools, batch work, pipelines, and automated actions.</p><div class="density-calc"><div class="density-result"><b>21.04</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>27</b> keyword-family hits</span><span><b>1,283</b> words analyzed</span></div></div><div class="excerpt-block"><div class="excerpt-label">actual source text with matched terms highlighted</div><blockquote>Song et al 2026 arXiv 2604 05018 five-<mark>agent</mark> <mark>pipeline</mark> to turn unstructured research materials idea experimental log LaTeX template conference guidelines optional</blockquote><div class="calc-note">sources/Ar9av__PaperOrchestra/skills/paper-orchestra/SKILL.md · 54 keyword-family hits in the representative file</div></div><div class="term-row"><span>agent</span><span>agents</span><span>script</span><span>scripts</span><span>batch</span><span>automate</span><span>pipeline</span><span>tool</span></div><p class="caveat"><b>Caveat:</b> Automation cues do not prove the automation is runnable or safe in a new environment.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">keyword density</span><span class="scale">hits / 1k words</span></div><h3>Venue language</h3><p>Keyword density for journal, conference, submission, Nature, reviewer, and venue-specific terms.</p><div class="density-calc"><div class="density-result"><b>26.99</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>59</b> keyword-family hits</span><span><b>2,186</b> words analyzed</span></div></div><div class="excerpt-block"><div class="excerpt-label">actual source text with matched terms highlighted</div><blockquote>name academic-paper-<mark>reviewer</mark> description Multi-perspective academic paper review with dynamic <mark>reviewer</mark> personas Simulates 5 independent <mark>reviewers</mark> EIC 3 peer <mark>reviewers</mark> Devil&#x27;s Advocate with</blockquote><div class="calc-note">sources/Imbad0202__academic-research-skills/academic-paper-reviewer/SKILL.md · 79 keyword-family hits in the representative file</div></div><div class="term-row"><span>journal</span><span>conference</span><span>submission</span><span>Nature</span><span>reviewer</span><span>reviewers</span><span>venue</span><span>APA</span></div><p class="caveat"><b>Caveat:</b> Venue wording can be useful for fit, but may over-specialize a skill for general academic use.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">keyword density</span><span class="scale">hits / 1k words</span></div><h3>Tool/API language</h3><p>Keyword density for APIs, databases, libraries, PubMed, Semantic Scholar, arXiv, Zotero, and similar tool references.</p><div class="density-calc"><div class="density-result"><b>36.61</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>151</b> keyword-family hits</span><span><b>4,124</b> words analyzed</span></div></div><div class="excerpt-block"><div class="excerpt-label">actual source text with matched terms highlighted</div><blockquote>When true download top 3-5 most relevant <mark>arXiv</mark> PDFs to PAPER_LIBRARY after search When false default only fetch metadata title abstract authors</blockquote><div class="calc-note">sources/wanshuiyin__Auto-claude-code-research-in-sleep/skills/research-lit/SKILL.md · 125 keyword-family hits in the representative file</div></div><div class="term-row"><span>API</span><span>PubMed</span><span>Semantic Scholar</span><span>arXiv</span><span>Zotero</span><span>CrossRef</span><span>OpenAlex</span><span>DOI</span></div><p class="caveat"><b>Caveat:</b> Tool references may require credentials, setup, or live services that were not activated in this collection.</p></article></div>
+    </section>
+
+    <section id="workbook" class="section guide-step" data-step-title="Inspect excerpts">
+      <div class="section-head">
+        <div><div class="eyebrow">Step 2</div><h2>Inspect one excerpt per compared source</h2><p>Each row uses one representative source from the same-task comparison table and shows its strongest style-axis reading.</p></div>
+        <div class="section-note">Rows are folded so the page stays readable. Open a row when you want the text, calculation, and axis profile together.</div>
+      </div>
+      <div class="workbook-list"><details class="workbook-row"><summary><b>AI-4-Phi / PhilLit</b><span>Literature review / deep research</span><strong>workflow 27.2/1k</strong></summary><div class="workbook-body"><blockquote>any research topic in philosophy Manages 6-<mark>phase</mark> <mark>workflow</mark> including domain decomposition literature search and synthesis Use proactively when</blockquote><div class="density-calc"><div class="density-result"><b>27.19</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>65</b> keyword-family hits</span><span><b>2,391</b> words analyzed</span></div></div><p><b>Style label:</b> Philosophy literature specialist</p><p><b>Approach:</b> Uses domain decomposition and philosophy-specific sources/APIs before synthesis.</p><p><b>Representative path:</b> sources/AI-4-Phi__PhilLit/.claude/skills/literature-review/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:21.3%"></i></div><b>7.1</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:33.9%"></i></div><b>11.3</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:81.6%"></i></div><b>27.2</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:20.1%"></i></div><b>6.7</b></div><div class="axis-bar"><span>automation</span><div><i style="width:48.9%"></i></div><b>16.3</b></div><div class="axis-bar"><span>venue</span><div><i style="width:2.0%"></i></div><b>0.4</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:26.3%"></i></div><b>8.8</b></div></div></div></details>
+<details class="workbook-row"><summary><b>Ar9av / PaperOrchestra</b><span>End-to-end pipeline / orchestration</span><strong>workflow 31.2/1k</strong></summary><div class="workbook-body"><blockquote>al 2026 arXiv 2604 05018 five-agent <mark>pipeline</mark> to turn unstructured research materials idea experimental log LaTeX template conference</blockquote><div class="density-calc"><div class="density-result"><b>31.18</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>40</b> keyword-family hits</span><span><b>1,283</b> words analyzed</span></div></div><p><b>Style label:</b> Paper-generation orchestrator</p><p><b>Approach:</b> Places the task inside a PaperOrchestra step with strict inputs, helper scripts, and downstream handoffs.</p><p><b>Representative path:</b> sources/Ar9av__PaperOrchestra/skills/paper-orchestra/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:21.0%"></i></div><b>7.0</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:21.0%"></i></div><b>7.0</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:93.5%"></i></div><b>31.2</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:21.0%"></i></div><b>7.0</b></div><div class="axis-bar"><span>automation</span><div><i style="width:63.1%"></i></div><b>21.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:9.4%"></i></div><b>3.1</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:44.4%"></i></div><b>14.8</b></div></div></div></details>
+<details class="workbook-row"><summary><b>Boom5426 / Nature-Paper-Skills</b><span>Citation / reference verification</span><strong>evidence 94.2/1k</strong></summary><div class="workbook-body"><blockquote>name <mark>citation</mark>-verifier description Use when checking manuscript <mark>citations</mark> bibliography hygiene <mark>DOI</mark> or PMID completeness placeholder references or BibTeX</blockquote><div class="density-calc"><div class="density-result"><b>94.21</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>70</b> keyword-family hits</span><span><b>743</b> words analyzed</span></div></div><p><b>Style label:</b> Nature manuscript workflow coach</p><p><b>Approach:</b> Routes the work through claim/evidence/figure alignment, venue fit, and submission-facing checks.</p><p><b>Representative path:</b> sources/Boom5426__Nature-Paper-Skills/skills/core/citation-verifier/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:24.2%"></i></div><b>8.1</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:100.0%"></i></div><b>94.2</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:4.1%"></i></div><b>1.4</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:44.4%"></i></div><b>14.8</b></div><div class="axis-bar"><span>automation</span><div><i style="width:16.1%"></i></div><b>5.4</b></div><div class="axis-bar"><span>venue</span><div><i style="width:44.4%"></i></div><b>14.8</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:96.9%"></i></div><b>32.3</b></div></div></div></details>
+<details class="workbook-row"><summary><b>Imbad0202 / academic-research-skills</b><span>Citation / reference verification</span><strong>workflow 78.6/1k</strong></summary><div class="workbook-body"><blockquote>name academic-<mark>pipeline</mark> description Orchestrator for the full academic research <mark>pipeline</mark> research write integrity check review revise re-review re-revise</blockquote><div class="density-calc"><div class="density-result"><b>78.57</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>283</b> keyword-family hits</span><span><b>3,602</b> words analyzed</span></div></div><p><b>Style label:</b> Integrity-gated auditor</p><p><b>Approach:</b> Treats the task as a gated integrity process with ledgers, verification, and pass/fail checkpoints.</p><p><b>Representative path:</b> sources/Imbad0202__academic-research-skills/academic-pipeline/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:69.1%"></i></div><b>23.0</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:64.9%"></i></div><b>21.6</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:100.0%"></i></div><b>78.6</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:3.3%"></i></div><b>1.1</b></div><div class="axis-bar"><span>automation</span><div><i style="width:20.0%"></i></div><b>6.7</b></div><div class="axis-bar"><span>venue</span><div><i style="width:6.7%"></i></div><b>2.2</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:14.2%"></i></div><b>4.7</b></div></div></div></details>
+<details class="workbook-row"><summary><b>K-Dense-AI / scientific-agent-skills</b><span>Figures / tables / slides</span><strong>workflow 8.2/1k</strong></summary><div class="workbook-body"><blockquote>Pro Preview Review Smart Iterative Refinement <mark>Workflow</mark> The AI generation system uses smart iteration it only regenerates if</blockquote><div class="density-calc"><div class="density-result"><b>8.24</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>21</b> keyword-family hits</span><span><b>2,549</b> words analyzed</span></div></div><p><b>Style label:</b> Scientific tool/database operator</p><p><b>Approach:</b> Treats the task as a scientific tool or package workflow with examples and reference files.</p><p><b>Representative path:</b> sources/K-Dense-AI__scientific-agent-skills/scientific-skills/scientific-schematics/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:10.6%"></i></div><b>3.5</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:10.6%"></i></div><b>3.5</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:24.7%"></i></div><b>8.2</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:16.5%"></i></div><b>5.5</b></div><div class="axis-bar"><span>automation</span><div><i style="width:11.8%"></i></div><b>3.9</b></div><div class="axis-bar"><span>venue</span><div><i style="width:15.3%"></i></div><b>5.1</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:17.6%"></i></div><b>5.9</b></div></div></div></details>
+<details class="workbook-row"><summary><b>Master-cai / Research-Paper-Writing-Skills</b><span>Manuscript writing / polishing</span><strong>rhetoric 76.4/1k</strong></summary><div class="workbook-body"><blockquote>a research paper into a reviewer-friendly high-<mark>clarity</mark> draft Prioritize first-impression quality figures/tables/layout logical flow and evidence-backed claims Core</blockquote><div class="density-calc"><div class="density-result"><b>76.40</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>45</b> keyword-family hits</span><span><b>589</b> words analyzed</span></div></div><p><b>Style label:</b> ML paper-writing style guide</p><p><b>Approach:</b> Treats writing as ML/CV/NLP paper craft adapted from academic writing notes.</p><p><b>Representative path:</b> sources/Master-cai__Research-Paper-Writing-Skills/research-paper-writing/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:15.3%"></i></div><b>5.1</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:76.4%"></i></div><b>25.5</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:15.3%"></i></div><b>5.1</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:100.0%"></i></div><b>76.4</b></div><div class="axis-bar"><span>automation</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:15.3%"></i></div><b>5.1</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:5.1%"></i></div><b>1.7</b></div></div></div></details>
+<details class="workbook-row"><summary><b>NousResearch / hermes-agent</b><span>Manuscript writing / polishing</span><strong>workflow 13.5/1k</strong></summary><div class="workbook-body"><blockquote>name research-paper-writing title Research Paper Writing <mark>Pipeline</mark> description Write ML papers for NeurIPS/ICML/ICLR design submit version 1 1</blockquote><div class="density-calc"><div class="density-result"><b>13.53</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>161</b> keyword-family hits</span><span><b>11,900</b> words analyzed</span></div></div><p><b>Style label:</b> General paper-writing pipeline</p><p><b>Approach:</b> Organizes the task as a staged workflow.</p><p><b>Representative path:</b> sources/NousResearch__hermes-agent/skills/research/research-paper-writing/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:23.2%"></i></div><b>7.7</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:29.5%"></i></div><b>9.8</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:40.6%"></i></div><b>13.5</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:29.5%"></i></div><b>9.8</b></div><div class="axis-bar"><span>automation</span><div><i style="width:17.1%"></i></div><b>5.7</b></div><div class="axis-bar"><span>venue</span><div><i style="width:17.6%"></i></div><b>5.9</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:32.0%"></i></div><b>10.7</b></div></div></div></details>
+<details class="workbook-row"><summary><b>Yuan1z0825 / nature-skills</b><span>Manuscript writing / polishing</span><strong>rhetoric 40.6/1k</strong></summary><div class="workbook-body"><blockquote>description Polish restructure or translate academic <mark>prose</mark> into Nature-leaning English using the paper-architecture and writing-strategy principles from Scientific</blockquote><div class="density-calc"><div class="density-result"><b>40.60</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>68</b> keyword-family hits</span><span><b>1,675</b> words analyzed</span></div></div><p><b>Style label:</b> Nature editorial mentor</p><p><b>Approach:</b> Starts from argument, reader, journal style, and overclaim control before line edits.</p><p><b>Representative path:</b> sources/Yuan1z0825__nature-skills/nature-polishing/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:35.8%"></i></div><b>11.9</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:43.0%"></i></div><b>14.3</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:3.6%"></i></div><b>1.2</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:100.0%"></i></div><b>40.6</b></div><div class="axis-bar"><span>automation</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:2.0%"></i></div><b>0.6</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:2.0%"></i></div><b>0.0</b></div></div></div></details>
+<details class="workbook-row"><summary><b>jamditis / claude-skills-journalism</b><span>Manuscript writing / polishing</span><strong>venue 9.7/1k</strong></summary><div class="workbook-body"><blockquote>article citekey author author title title <mark>journal</mark> <mark>journal</mark> year year volume volume number number pages pages doi doi</blockquote><div class="density-calc"><div class="density-result"><b>9.73</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>18</b> keyword-family hits</span><span><b>1,849</b> words analyzed</span></div></div><p><b>Style label:</b> Journalism/academic hybrid</p><p><b>Approach:</b> Organizes the task as a staged workflow.</p><p><b>Representative path:</b> sources/jamditis__claude-skills-journalism/academic-writing/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:3.2%"></i></div><b>1.1</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:14.6%"></i></div><b>4.9</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:4.9%"></i></div><b>1.6</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:17.9%"></i></div><b>6.0</b></div><div class="axis-bar"><span>automation</span><div><i style="width:2.0%"></i></div><b>0.5</b></div><div class="axis-bar"><span>venue</span><div><i style="width:29.2%"></i></div><b>9.7</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:6.5%"></i></div><b>2.2</b></div></div></div></details>
+<details class="workbook-row"><summary><b>kesslerio / academic-deep-research-clawhub-skill</b><span>Literature review / deep research</span><strong>evidence 28.4/1k</strong></summary><div class="workbook-body"><blockquote>2-cycle research per theme APA 7th <mark>citations</mark> <mark>evidence</mark> hierarchy and 3 user checkpoints Self-contained using native OpenClaw tools</blockquote><div class="density-calc"><div class="density-result"><b>28.44</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>6</b> keyword-family hits</span><span><b>211</b> words analyzed</span></div></div><p><b>Style label:</b> Transparent APA evidence researcher</p><p><b>Approach:</b> Emphasizes transparent search cycles, APA citations, evidence hierarchy, and user checkpoints.</p><p><b>Representative path:</b> sources/kesslerio__academic-deep-research-clawhub-skill/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:28.4%"></i></div><b>9.5</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:85.3%"></i></div><b>28.4</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:28.4%"></i></div><b>9.5</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:42.7%"></i></div><b>14.2</b></div><div class="axis-bar"><span>automation</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:14.2%"></i></div><b>4.7</b></div></div></div></details>
+<details class="workbook-row"><summary><b>kgraph57 / paper-writer-skill</b><span>Manuscript writing / polishing</span><strong>workflow 22.4/1k</strong></summary><div class="workbook-body"><blockquote>name paper-writer description Medical/scientific paper writing <mark>workflow</mark> skill Manages the full <mark>pipeline</mark> from literature search to submission-ready manuscript</blockquote><div class="density-calc"><div class="density-result"><b>22.44</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>135</b> keyword-family hits</span><span><b>6,016</b> words analyzed</span></div></div><p><b>Style label:</b> IMRAD medical/scientific writer</p><p><b>Approach:</b> Uses an IMRAD/stage-gate medical-scientific paper lifecycle.</p><p><b>Representative path:</b> sources/kgraph57__paper-writer-skill/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:28.4%"></i></div><b>9.5</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:17.0%"></i></div><b>5.7</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:67.3%"></i></div><b>22.4</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:30.4%"></i></div><b>10.1</b></div><div class="axis-bar"><span>automation</span><div><i style="width:27.4%"></i></div><b>9.1</b></div><div class="axis-bar"><span>venue</span><div><i style="width:33.9%"></i></div><b>11.3</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:5.5%"></i></div><b>1.8</b></div></div></div></details>
+<details class="workbook-row"><summary><b>kjgarza / marketplace-claude</b><span>Literature review / deep research</span><strong>tool_api 23.2/1k</strong></summary><div class="workbook-body"><blockquote>literature reviews using multiple academic databases <mark>PubMed</mark> <mark>arXiv</mark> bioRxiv <mark>Semantic Scholar</mark> etc This skill should be used when</blockquote><div class="density-calc"><div class="density-result"><b>23.21</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>51</b> keyword-family hits</span><span><b>2,197</b> words analyzed</span></div></div><p><b>Style label:</b> Scholarly communications operator</p><p><b>Approach:</b> Organizes the task as a staged workflow.</p><p><b>Representative path:</b> sources/kjgarza__marketplace-claude/plugins/scholarly-comms-researcher/skills/literature-review/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:9.6%"></i></div><b>3.2</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:61.4%"></i></div><b>20.5</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:17.8%"></i></div><b>5.9</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:10.9%"></i></div><b>3.6</b></div><div class="axis-bar"><span>automation</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:16.4%"></i></div><b>5.5</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:69.6%"></i></div><b>23.2</b></div></div></div></details>
+<details class="workbook-row"><summary><b>lingzhi227 / agent-research-skills</b><span>End-to-end pipeline / orchestration</span><strong>workflow 43.4/1k</strong></summary><div class="workbook-body"><blockquote>paper-assembly description Orchestrate the full paper <mark>pipeline</mark> end-to-end Manage state propagation between phases literature plan code experiments figures</blockquote><div class="density-calc"><div class="density-result"><b>43.43</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>74</b> keyword-family hits</span><span><b>1,704</b> words analyzed</span></div></div><p><b>Style label:</b> Scripted lifecycle toolkit</p><p><b>Approach:</b> Breaks the task into small lifecycle skills supported by scripts and validation utilities.</p><p><b>Representative path:</b> sources/lingzhi227__agent-research-skills/skills/paper-assembly/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:40.5%"></i></div><b>13.5</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:21.1%"></i></div><b>7.0</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:100.0%"></i></div><b>43.4</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>automation</span><div><i style="width:31.7%"></i></div><b>10.6</b></div><div class="axis-bar"><span>venue</span><div><i style="width:5.3%"></i></div><b>1.8</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:42.2%"></i></div><b>14.1</b></div></div></div></details>
+<details class="workbook-row"><summary><b>shubhamsaboo / awesome-llm-apps</b><span>Citation / reference verification</span><strong>evidence 47.8/1k</strong></summary><div class="workbook-body"><blockquote>fact verification and misinformation identification using <mark>evidence</mark>-based analysis Use when verifying <mark>claims</mark> checking facts identifying misinformation evaluating source</blockquote><div class="density-calc"><div class="density-result"><b>47.82</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>34</b> keyword-family hits</span><span><b>711</b> words analyzed</span></div></div><p><b>Style label:</b> Generalist research template</p><p><b>Approach:</b> Uses broad expert-role templates with credibility hierarchy and structured output.</p><p><b>Representative path:</b> sources/shubhamsaboo__awesome-llm-apps/awesome_agent_skills/fact-checker/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:8.4%"></i></div><b>2.8</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:100.0%"></i></div><b>47.8</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:46.4%"></i></div><b>15.5</b></div><div class="axis-bar"><span>automation</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:2.0%"></i></div><b>0.0</b></div></div></div></details>
+<details class="workbook-row"><summary><b>wanshuiyin / Auto-claude-code-research-in-sleep</b><span>Literature review / deep research</span><strong>tool_api 36.6/1k</strong></summary><div class="workbook-body"><blockquote>true download top 3-5 most relevant <mark>arXiv</mark> PDFs to PAPER_LIBRARY after search When false default only fetch metadata</blockquote><div class="density-calc"><div class="density-result"><b>36.61</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>151</b> keyword-family hits</span><span><b>4,124</b> words analyzed</span></div></div><p><b>Style label:</b> Autonomous research-loop engineer</p><p><b>Approach:</b> Frames the task as autonomous iterative research with model loops, review loops, and search expansion.</p><p><b>Representative path:</b> sources/wanshuiyin__Auto-claude-code-research-in-sleep/skills/research-lit/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:16.0%"></i></div><b>5.3</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:39.3%"></i></div><b>13.1</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:18.2%"></i></div><b>6.1</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:4.3%"></i></div><b>1.4</b></div><div class="axis-bar"><span>automation</span><div><i style="width:26.9%"></i></div><b>9.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:24.0%"></i></div><b>8.0</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:100.0%"></i></div><b>36.6</b></div></div></div></details>
+<details class="workbook-row"><summary><b>yananlong / codex-skills</b><span>Citation / reference verification</span><strong>tool_api 33.6/1k</strong></summary><div class="workbook-body"><blockquote>name research-results-auditor description Audit ML/statistics experiment outputs for validity confounds statistical support calibration and mismatch between measured results</blockquote><div class="density-calc"><div class="density-result"><b>33.62</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>31</b> keyword-family hits</span><span><b>922</b> words analyzed</span></div></div><p><b>Style label:</b> Codex research workflow set</p><p><b>Approach:</b> Organizes the task as a staged workflow.</p><p><b>Representative path:</b> sources/yananlong__codex-skills/research/research-results-auditor/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:3.2%"></i></div><b>1.1</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:68.3%"></i></div><b>22.8</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:9.8%"></i></div><b>3.2</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:19.5%"></i></div><b>6.5</b></div><div class="axis-bar"><span>automation</span><div><i style="width:3.2%"></i></div><b>1.1</b></div><div class="axis-bar"><span>venue</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:100.0%"></i></div><b>33.6</b></div></div></div></details>
+<details class="workbook-row"><summary><b>ymx10086 / ResearchClaw</b><span>End-to-end pipeline / orchestration</span><strong>evidence 38.8/1k</strong></summary><div class="workbook-body"><blockquote>research-workflows description Manage project-centric research workflows <mark>claims</mark> <mark>evidence</mark> notes and experiments Use when the task should be persisted</blockquote><div class="density-calc"><div class="density-result"><b>38.76</b><span>hits per 1,000 words</span></div><div class="density-inputs"><span><b>5</b> keyword-family hits</span><span><b>129</b> words analyzed</span></div></div><p><b>Style label:</b> Research assistant ecosystem</p><p><b>Approach:</b> Operates through tools, APIs, or scripts.</p><p><b>Representative path:</b> sources/ymx10086__ResearchClaw/src/researchclaw/agents/skills/research_workflows/SKILL.md</p><div class="axis-bars"><div class="axis-bar"><span>guardrail</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>evidence</span><div><i style="width:100.0%"></i></div><b>38.8</b></div><div class="axis-bar"><span>workflow</span><div><i style="width:69.8%"></i></div><b>23.3</b></div><div class="axis-bar"><span>rhetoric</span><div><i style="width:46.5%"></i></div><b>15.5</b></div><div class="axis-bar"><span>automation</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>venue</span><div><i style="width:2.0%"></i></div><b>0.0</b></div><div class="axis-bar"><span>tool API</span><div><i style="width:2.0%"></i></div><b>0.0</b></div></div></div></details></div>
+    </section>
+
+    <section id="scoring" class="section guide-step" data-step-title="Build formula components">
+      <div class="section-head">
+        <div><div class="eyebrow">Step 3</div><h2>Build formula components from visible signals</h2><p>The 1-5 quality dimensions in <code>QUALITY_SCORECARD.tsv</code> are derived from 0-100 formula indices. The component rows are stored in <code>QUALITY_SCORE_COMPONENTS.tsv</code>, so the score layer no longer depends on an unreproducible LLM or manual judge.</p></div>
+        <div class="section-note">The cards below show the formula, input tables, and a high-scoring example with its component values.</div>
+      </div>
+      <div class="metric-grid"><article class="metric-card"><div class="metric-top"><span class="pill">formula components</span><span class="scale">0-100 index</span></div><h3>Grounding</h3><p>How strongly the skill set anchors instructions in academic norms, evidence handling, source verification, checklists, protocols, or domain references.</p><p class="method-evidence"><b>Inputs used:</b> SKILL_ANALYSIS grounding signal coverage and variety; SOURCE_ANALYSIS reference-file counts; TASK_STYLE_AXES evidence-language density.</p><div class="formula-wide"><div><span>Formula</span><code>0.35*grounded_skill_share + 0.25*unique_grounding_cues_norm + 0.25*refs_per_skill_log_norm + 0.15*evidence_density_norm</code></div><div class="formula-example"><span>Highest example</span><b>Imbad0202 / academic-research-skills</b><div><strong>90.0 index</strong><strong>5/5</strong></div></div><div class="component-list"><div class="component-row"><span>grounded skill share</span><b>1.000</b></div><div class="component-row"><span>unique grounding cues</span><b>15</b></div><div class="component-row"><span>unique grounding cues norm</span><b>1.000</b></div><div class="component-row"><span>refs per skill</span><b>18.500</b></div><div class="component-row"><span>refs per skill log norm</span><b>0.817</b></div><div class="component-row"><span>evidence density avg</span><b>18.247</b></div><div class="component-row"><span>evidence density norm</span><b>0.642</b></div></div></div><p class="caveat"><b>Caveat:</b> Formula-derived from grounding cue coverage, cue variety, reference-file density, and evidence-language density. It is still not disciplinary peer review.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">formula components</span><span class="scale">0-100 index</span></div><h3>Operational depth</h3><p>How much the skill set goes beyond prose instructions into structured workflows, gates, support files, scripts, templates, agents, state, or artifact contracts.</p><p class="method-evidence"><b>Inputs used:</b> SKILL_ANALYSIS design/workflow signals; SOURCE_ANALYSIS support files and median length; TASK_STYLE_AXES workflow-language density.</p><div class="formula-wide"><div><span>Formula</span><code>0.25*design_signal_share + 0.20*workflow_signal_share + 0.20*support_per_skill_log_norm + 0.15*median_lines_norm + 0.10*artifact_variety + 0.10*workflow_density_norm</code></div><div class="formula-example"><span>Highest example</span><b>Imbad0202 / academic-research-skills</b><div><strong>94.1 index</strong><strong>5/5</strong></div></div><div class="component-list"><div class="component-row"><span>design signal share</span><b>1.000</b></div><div class="component-row"><span>workflow signal share</span><b>1.000</b></div><div class="component-row"><span>support per skill</span><b>32.750</b></div><div class="component-row"><span>support per skill log norm</span><b>0.843</b></div><div class="component-row"><span>median lines</span><b>443</b></div><div class="component-row"><span>median lines norm</span><b>0.984</b></div><div class="component-row"><span>artifact variety</span><b>0.750</b></div><div class="component-row"><span>workflow density avg</span><b>58.023</b></div></div></div><p class="caveat"><b>Caveat:</b> Formula-derived from design/workflow signals, support-file density, median length, artifact variety, and workflow-language density. More machinery can also add friction.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">formula components</span><span class="scale">0-100 index</span></div><h3>Validation</h3><p>Whether the collected files and recent repository notes contain test, audit, benchmark, validation, or result-reporting signals.</p><p class="method-evidence"><b>Inputs used:</b> SKILL_ANALYSIS test/validation signal coverage and variety; REPOSITORY_ACTIVITY_ANALYSIS sampled recent commit text.</p><div class="formula-wide"><div><span>Formula</span><code>0.55*validation_skill_share + 0.30*unique_validation_cues_norm + 0.15*recent_commit_validation_hits_norm</code></div><div class="formula-example"><span>Highest example</span><b>Imbad0202 / academic-research-skills</b><div><strong>96.3 index</strong><strong>5/5</strong></div></div><div class="component-list"><div class="component-row"><span>validation skill share</span><b>1.000</b></div><div class="component-row"><span>unique validation cues</span><b>9</b></div><div class="component-row"><span>unique validation cues norm</span><b>1.000</b></div><div class="component-row"><span>recent commit validation hits</span><b>6</b></div><div class="component-row"><span>recent commit validation hits norm</span><b>0.750</b></div></div></div><p class="caveat"><b>Caveat:</b> Formula-derived from visible validation cue coverage, cue variety, and sampled commit keywords. It measures evidence visibility, not guaranteed performance.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">formula components</span><span class="scale">0-100 index</span></div><h3>Maintenance</h3><p>Repository activity signal based on latest commit date and sampled recent commit count at collection time.</p><p class="method-evidence"><b>Inputs used:</b> REPOSITORY_ACTIVITY_ANALYSIS latest commit date and sampled commit count, using the May 3, 2026 collection date as the recency reference.</p><div class="formula-wide"><div><span>Formula</span><code>0.75*commit_recency_index + 0.25*sampled_commit_count_norm</code></div><div class="formula-example"><span>Highest example</span><b>Imbad0202 / academic-research-skills</b><div><strong>100.0 index</strong><strong>5/5</strong></div></div><div class="component-list"><div class="component-row"><span>latest commit date</span><b>2026-05-02</b></div><div class="component-row"><span>commit recency index</span><b>1.000</b></div><div class="component-row"><span>sampled commit count</span><b>50</b></div><div class="component-row"><span>sampled commit count norm</span><b>1.000</b></div></div></div><p class="caveat"><b>Caveat:</b> Formula-derived snapshot. Mirrors and copied packs can inherit activity patterns that do not mean every skill is actively maintained.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">formula components</span><span class="scale">0-100 index</span></div><h3>Adoption</h3><p>Public GitHub interest signal based on log-scaled stars and forks in the repository snapshot.</p><p class="method-evidence"><b>Inputs used:</b> GITHUB_REPO_METRICS public stars and forks, log-scaled against the maximum values in the collected set.</p><div class="formula-wide"><div><span>Formula</span><code>0.80*log1p(stars)/log1p(max_stars) + 0.20*log1p(forks)/log1p(max_forks)</code></div><div class="formula-example"><span>Highest example</span><b>NousResearch / hermes-agent</b><div><strong>100.0 index</strong><strong>5/5</strong></div></div><div class="component-list"><div class="component-row"><span>stars</span><b>129916</b></div><div class="component-row"><span>stars log norm</span><b>1.000</b></div><div class="component-row"><span>forks</span><b>19627</b></div><div class="component-row"><span>forks log norm</span><b>1.000</b></div><div class="component-row"><span>max stars</span><b>129916</b></div><div class="component-row"><span>max forks</span><b>19627</b></div></div></div><p class="caveat"><b>Caveat:</b> Popularity is not quality. New, niche, or private-use research skills may be strong despite low adoption.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">formula components</span><span class="scale">0-100 index</span></div><h3>Specificity</h3><p>How clearly the skill set concentrates in a domain, venue, workflow, or task instead of spreading across many areas.</p><p class="method-evidence"><b>Inputs used:</b> AREA_BY_SOURCE dominant area concentration and active area count; SOURCE_ANALYSIS standard skill count.</p><div class="formula-wide"><div><span>Formula</span><code>0.50*dominant_area_share + 0.25*inverse_active_area_count + 0.25*inverse_log_skill_count</code></div><div class="formula-example"><span>Highest example</span><b>Master-cai / Research-Paper-Writing-Skills</b><div><strong>96.6 index</strong><strong>5/5</strong></div></div><div class="component-list"><div class="component-row"><span>dominant area</span><b>Peer review / rebuttal</b></div><div class="component-row"><span>dominant area share</span><b>1.000</b></div><div class="component-row"><span>active areas</span><b>1</b></div><div class="component-row"><span>inverse active area count</span><b>1.000</b></div><div class="component-row"><span>skill count</span><b>1</b></div><div class="component-row"><span>inverse log skill count</span><b>0.864</b></div></div></div><p class="caveat"><b>Caveat:</b> Formula-derived from dominant area share, active area count, and skill-count focus. High specificity helps routing but may reduce reuse.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">formula components</span><span class="scale">0-100 index</span></div><h3>Caution</h3><p>How much care is needed before activation or merging, considering duplicated names, breadth, automation language, and tool/API language.</p><p class="method-evidence"><b>Inputs used:</b> Duplicate SKILL.md names across sources; SOURCE_ANALYSIS standard skill count; TASK_STYLE_AXES automation and tool/API densities.</p><div class="formula-wide"><div><span>Formula</span><code>0.35*duplicate_skill_name_share + 0.25*log_skill_count_norm + 0.20*automation_density_norm + 0.20*tool_api_density_norm</code></div><div class="formula-example"><span>Highest example</span><b>K-Dense-AI / scientific-agent-skills</b><div><strong>67.0 index</strong><strong>4/5</strong></div></div><div class="component-list"><div class="component-row"><span>duplicate skill name share</span><b>1.000</b></div><div class="component-row"><span>skill count</span><b>135</b></div><div class="component-row"><span>log skill count norm</span><b>0.963</b></div><div class="component-row"><span>automation density avg</span><b>1.960</b></div><div class="component-row"><span>automation density norm</span><b>0.120</b></div><div class="component-row"><span>tool api density avg</span><b>5.160</b></div><div class="component-row"><span>tool api density norm</span><b>0.277</b></div></div></div><p class="caveat"><b>Caveat:</b> Formula-derived caution does not mean low value. It means the skill set should be routed, namespaced, reviewed, or used as a support library.</p></article></div>
+    </section>
+
+    <section id="formula" class="section guide-step" data-step-title="Read score scales">
+      <div class="section-head">
+        <div><div class="eyebrow">Step 4</div><h2>Read the 1-5 quality dimensions</h2><p>These cards explain what low and high scores mean, then show how many source skill sets landed in each band.</p></div>
+        <div class="section-note">Formula examples and component values stay in Step 3, so this step can focus on interpreting the scale.</div>
+      </div>
+      <div class="metric-grid"><article class="metric-card"><div class="metric-top"><span class="pill">score scale</span><span class="scale">0-100 -&gt; 1-5</span></div><h3>Grounding</h3><p>How strongly the skill set anchors instructions in academic norms, evidence handling, source verification, checklists, protocols, or domain references.</p><div class="scale-guide"><div><b>1</b><span>weakly grounded</span></div><div><b>5</b><span>well grounded</span></div></div><div class="score-distribution"><span class="score-level score-level-1"><b>1</b>1</span><span class="score-level score-level-2"><b>2</b>5</span><span class="score-level score-level-3"><b>3</b>8</span><span class="score-level score-level-4"><b>4</b>16</span><span class="score-level score-level-5"><b>5</b>3</span></div><table class="rubric-table"><tbody><tr><th>1</th><td>0-19.9 index points: low formula signal.</td></tr><tr><th>2</th><td>20-39.9 index points: limited formula signal.</td></tr><tr><th>3</th><td>40-59.9 index points: moderate formula signal.</td></tr><tr><th>4</th><td>60-79.9 index points: strong formula signal.</td></tr><tr><th>5</th><td>80-100 index points: very strong formula signal.</td></tr></tbody></table><p class="caveat"><b>Caveat:</b> Formula-derived from grounding cue coverage, cue variety, reference-file density, and evidence-language density. It is still not disciplinary peer review.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">score scale</span><span class="scale">0-100 -&gt; 1-5</span></div><h3>Operational depth</h3><p>How much the skill set goes beyond prose instructions into structured workflows, gates, support files, scripts, templates, agents, state, or artifact contracts.</p><div class="scale-guide"><div><b>1</b><span>prompt-like</span></div><div><b>5</b><span>system-like</span></div></div><div class="score-distribution"><span class="score-level score-level-1"><b>1</b>3</span><span class="score-level score-level-2"><b>2</b>2</span><span class="score-level score-level-3"><b>3</b>7</span><span class="score-level score-level-4"><b>4</b>18</span><span class="score-level score-level-5"><b>5</b>3</span></div><table class="rubric-table"><tbody><tr><th>1</th><td>0-19.9 index points: low formula signal.</td></tr><tr><th>2</th><td>20-39.9 index points: limited formula signal.</td></tr><tr><th>3</th><td>40-59.9 index points: moderate formula signal.</td></tr><tr><th>4</th><td>60-79.9 index points: strong formula signal.</td></tr><tr><th>5</th><td>80-100 index points: very strong formula signal.</td></tr></tbody></table><p class="caveat"><b>Caveat:</b> Formula-derived from design/workflow signals, support-file density, median length, artifact variety, and workflow-language density. More machinery can also add friction.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">score scale</span><span class="scale">0-100 -&gt; 1-5</span></div><h3>Validation</h3><p>Whether the collected files and recent repository notes contain test, audit, benchmark, validation, or result-reporting signals.</p><div class="scale-guide"><div><b>1</b><span>untested</span></div><div><b>5</b><span>reported tests/results</span></div></div><div class="score-distribution"><span class="score-level score-level-1"><b>1</b>1</span><span class="score-level score-level-2"><b>2</b>0</span><span class="score-level score-level-3"><b>3</b>1</span><span class="score-level score-level-4"><b>4</b>10</span><span class="score-level score-level-5"><b>5</b>21</span></div><table class="rubric-table"><tbody><tr><th>1</th><td>0-19.9 index points: low formula signal.</td></tr><tr><th>2</th><td>20-39.9 index points: limited formula signal.</td></tr><tr><th>3</th><td>40-59.9 index points: moderate formula signal.</td></tr><tr><th>4</th><td>60-79.9 index points: strong formula signal.</td></tr><tr><th>5</th><td>80-100 index points: very strong formula signal.</td></tr></tbody></table><p class="caveat"><b>Caveat:</b> Formula-derived from visible validation cue coverage, cue variety, and sampled commit keywords. It measures evidence visibility, not guaranteed performance.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">score scale</span><span class="scale">0-100 -&gt; 1-5</span></div><h3>Maintenance</h3><p>Repository activity signal based on latest commit date and sampled recent commit count at collection time.</p><div class="scale-guide"><div><b>1</b><span>quiet</span></div><div><b>5</b><span>recently updated</span></div></div><div class="score-distribution"><span class="score-level score-level-1"><b>1</b>0</span><span class="score-level score-level-2"><b>2</b>3</span><span class="score-level score-level-3"><b>3</b>4</span><span class="score-level score-level-4"><b>4</b>10</span><span class="score-level score-level-5"><b>5</b>16</span></div><table class="rubric-table"><tbody><tr><th>1</th><td>0-19.9 index points: low formula signal.</td></tr><tr><th>2</th><td>20-39.9 index points: limited formula signal.</td></tr><tr><th>3</th><td>40-59.9 index points: moderate formula signal.</td></tr><tr><th>4</th><td>60-79.9 index points: strong formula signal.</td></tr><tr><th>5</th><td>80-100 index points: very strong formula signal.</td></tr></tbody></table><p class="caveat"><b>Caveat:</b> Formula-derived snapshot. Mirrors and copied packs can inherit activity patterns that do not mean every skill is actively maintained.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">score scale</span><span class="scale">0-100 -&gt; 1-5</span></div><h3>Adoption</h3><p>Public GitHub interest signal based on log-scaled stars and forks in the repository snapshot.</p><div class="scale-guide"><div><b>1</b><span>little public signal</span></div><div><b>5</b><span>many stars/traffic</span></div></div><div class="score-distribution"><span class="score-level score-level-1"><b>1</b>10</span><span class="score-level score-level-2"><b>2</b>7</span><span class="score-level score-level-3"><b>3</b>7</span><span class="score-level score-level-4"><b>4</b>4</span><span class="score-level score-level-5"><b>5</b>5</span></div><table class="rubric-table"><tbody><tr><th>1</th><td>0-19.9 index points: low formula signal.</td></tr><tr><th>2</th><td>20-39.9 index points: limited formula signal.</td></tr><tr><th>3</th><td>40-59.9 index points: moderate formula signal.</td></tr><tr><th>4</th><td>60-79.9 index points: strong formula signal.</td></tr><tr><th>5</th><td>80-100 index points: very strong formula signal.</td></tr></tbody></table><p class="caveat"><b>Caveat:</b> Popularity is not quality. New, niche, or private-use research skills may be strong despite low adoption.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">score scale</span><span class="scale">0-100 -&gt; 1-5</span></div><h3>Specificity</h3><p>How clearly the skill set concentrates in a domain, venue, workflow, or task instead of spreading across many areas.</p><div class="scale-guide"><div><b>1</b><span>broad/mixed</span></div><div><b>5</b><span>focused</span></div></div><div class="score-distribution"><span class="score-level score-level-1"><b>1</b>0</span><span class="score-level score-level-2"><b>2</b>8</span><span class="score-level score-level-3"><b>3</b>10</span><span class="score-level score-level-4"><b>4</b>4</span><span class="score-level score-level-5"><b>5</b>11</span></div><table class="rubric-table"><tbody><tr><th>1</th><td>0-19.9 index points: low formula signal.</td></tr><tr><th>2</th><td>20-39.9 index points: limited formula signal.</td></tr><tr><th>3</th><td>40-59.9 index points: moderate formula signal.</td></tr><tr><th>4</th><td>60-79.9 index points: strong formula signal.</td></tr><tr><th>5</th><td>80-100 index points: very strong formula signal.</td></tr></tbody></table><p class="caveat"><b>Caveat:</b> Formula-derived from dominant area share, active area count, and skill-count focus. High specificity helps routing but may reduce reuse.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">score scale</span><span class="scale">0-100 -&gt; 1-5</span></div><h3>Caution</h3><p>How much care is needed before activation or merging, considering duplicated names, breadth, automation language, and tool/API language.</p><div class="scale-guide"><div><b>1</b><span>lower caution</span></div><div><b>5</b><span>higher caution</span></div></div><div class="score-distribution"><span class="score-level score-level-1"><b>1</b>15</span><span class="score-level score-level-2"><b>2</b>5</span><span class="score-level score-level-3"><b>3</b>12</span><span class="score-level score-level-4"><b>4</b>1</span><span class="score-level score-level-5"><b>5</b>0</span></div><table class="rubric-table"><tbody><tr><th>1</th><td>0-19.9 index points: low formula signal.</td></tr><tr><th>2</th><td>20-39.9 index points: limited formula signal.</td></tr><tr><th>3</th><td>40-59.9 index points: moderate formula signal.</td></tr><tr><th>4</th><td>60-79.9 index points: strong formula signal.</td></tr><tr><th>5</th><td>80-100 index points: very strong formula signal.</td></tr></tbody></table><p class="caveat"><b>Caveat:</b> Formula-derived caution does not mean low value. It means the skill set should be routed, namespaced, reviewed, or used as a support library.</p></article></div>
+    </section>
+
+    <section id="context" class="section guide-step" data-step-title="Add context and caveats">
+      <div class="section-head">
+        <div><div class="eyebrow">Step 5</div><h2>Add counts and repository context</h2><p>These metrics explain the dataset and repository context. They help triage, but they do not replace reading the skill files.</p></div>
+        <div class="section-note">These are mostly table-derived signals, so the cards show the source table interpretation rather than text excerpts.</div>
+      </div>
+      <div class="metric-grid"><article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Overall quality</h3><p>Weighted formula index combining grounding, operational depth, validation, maintenance, adoption, specificity, and inverse caution.</p><div class="mini-source"><span>example</span><b>Imbad0202 / academic-research-skills</b><strong>87.9</strong><p>Integrity-gated paper pipeline, verification-heavy drafting/review</p></div><p class="caveat"><b>Caveat:</b> A reproducible triage index, not a benchmark. Use it to prioritize inspection, then check the component formulas.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Visible source skill sets</h3><p>Number of source repositories/directories currently visible after filters.</p><div class="big-number">33</div><p>Counted from source directories represented in `SOURCES.tsv` and `SOURCE_ANALYSIS.tsv`.</p><p class="caveat"><b>Caveat:</b> Several sources are mirrors or overlapping libraries, so this is not the number of independent design philosophies.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Standard SKILL.md files</h3><p>Count of collected files named SKILL.md under the current filters.</p><div class="big-number">1,066</div><p>Checked against `SKILL_COUNT.txt` and `SKILL_FILES_RELATIVE.txt`.</p><p class="caveat"><b>Caveat:</b> Breadth can include duplicated or tool-specific skills. More files can mean coverage or clutter.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Breadth</h3><p>Approximate size of a source, usually standard plus non-standard skill files.</p><div class="snapshot-row"><div class="mini-source"><span>broad example</span><b>pur3v4d3r / pur3-pkb-codebase</b><strong>163 files</strong><p>Figures / visualization / tables / slides=68; Experiment / data analysis / statistics=29; Workflow / orchestration / project management=18; Citation / reference integrity=17</p></div><div class="mini-source"><span>focused example</span><b>Master-cai / Research-Paper-Writing-Skills</b><strong>1 files</strong><p>Focused ML/CV/NLP paper writing guidance</p></div></div><p class="caveat"><b>Caveat:</b> A broad pack can be valuable as a library but harder for newcomers to choose from.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Strong sources</h3><p>Count of visible source skill sets with a formula-derived overall quality index of 80 or higher.</p><div class="big-number">2</div><p>First examples: Imbad0202 / academic-research-skills; NousResearch / hermes-agent</p><p class="caveat"><b>Caveat:</b> The threshold is a convenience for skimming; source fit still depends on task and merge context.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>GitHub stars</h3><p>Public star count captured in the repository metrics snapshot.</p><div class="mini-source"><span>example</span><b>NousResearch / hermes-agent</b><strong>129,916</strong><p>Literature search, review, and synthesis</p></div><p class="caveat"><b>Caveat:</b> Stars are time-sensitive and popularity-biased. They should not override grounding or validation.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Open issues</h3><p>Public open issue count captured in the GitHub metrics snapshot.</p><div class="mini-source"><span>example</span><b>NousResearch / hermes-agent</b><strong>2,873</strong><p>Literature search, review, and synthesis</p></div><p class="caveat"><b>Caveat:</b> Issue count reflects repository habits and whole-repository scope. A high count can mean active use, unresolved work, or both.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Open pull requests</h3><p>Public open pull request count captured in the GitHub metrics snapshot.</p><div class="mini-source"><span>example</span><b>NousResearch / hermes-agent</b><strong>5,051</strong><p>Literature search, review, and synthesis</p></div><p class="caveat"><b>Caveat:</b> Pull request counts often describe the whole repository, not just the academic skill subset.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Latest commit date</h3><p>Most recent commit date recorded during collection.</p><div class="mini-source"><span>example</span><b>Imbad0202 / academic-research-skills</b><strong>2026-05-02</strong><p>Integrity-gated paper pipeline, verification-heavy drafting/review</p></div><p class="caveat"><b>Caveat:</b> A recent commit may touch packaging, docs, or unrelated skills; inspect the actual changes before assuming active maintenance.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Update frequency</h3><p>Human-readable activity summary derived from visible commit recency and repository activity.</p><div class="mini-source"><span>example</span><b>Ar9av / PaperOrchestra</b><strong>very active / recently updated</strong><p>Agentic AI-paper construction from structured idea/experiment logs</p></div><p class="caveat"><b>Caveat:</b> Mirrors and copied packs can inherit activity patterns that do not mean every skill is actively maintained.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Median skill length</h3><p>Median line count across standard SKILL.md files in a source.</p><div class="mini-source"><span>example</span><b>NousResearch / hermes-agent</b><strong>2,377</strong><p>Literature search, review, and synthesis</p></div><p class="caveat"><b>Caveat:</b> Longer instructions can mean useful detail or unnecessary friction. Length should be read with specificity and validation.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Longest skill length</h3><p>Line count of the longest standard SKILL.md file in a source.</p><div class="mini-source"><span>example</span><b>NousResearch / hermes-agent</b><strong>2,377</strong><p>Literature search, review, and synthesis</p></div><p class="caveat"><b>Caveat:</b> A single long skill can dominate this number; inspect the representative file before judging the whole source.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Total skill lines</h3><p>Total line count across standard SKILL.md files in a source.</p><div class="mini-source"><span>example</span><b>pur3v4d3r / pur3-pkb-codebase</b><strong>70,867</strong><p>Scientific figures, tables, slides, or visual outputs</p></div><p class="caveat"><b>Caveat:</b> A broad library naturally has more total lines. This is a size signal, not a quality score.</p></article>
+<article class="metric-card"><div class="metric-top"><span class="pill">context signal</span><span class="scale">snapshot/count</span></div><h3>Support files</h3><p>Adjacent references, scripts, templates, assets, or agent files bundled with the skills.</p><div class="mini-source"><span>highest support-file count</span><b>K-Dense-AI / claude-scientific-skills</b><strong>1115</strong><p>Broad Claude-oriented scientific tool/database skill coverage</p></div><p class="caveat"><b>Caveat:</b> Support files can make a workflow more operational, but they may require setup that was not tested here.</p></article></div>
+    </section>
+
+    <div class="guide-actions">
+      <button id="prevStep" class="button" type="button">Back</button>
+      <div id="stepStatus" class="step-status">Step 1 of 5</div>
+      <button id="nextStep" class="button primary" type="button">Next</button>
+    </div>
+
+    <footer>Generated from local TSV tables and collected source files. Excerpts are intentionally short and meant to point readers back to the full local sources.</footer>
+  </main>
+  <script>
+    const metricState = { step: 0 };
+    const hashSteps = {
+      "#density": 1,
+      "#workbook": 2,
+      "#scoring": 3,
+      "#formula": 4,
+      "#context": 5
+    };
+    function guideSteps() {
+      return Array.from(document.querySelectorAll(".guide-step"));
+    }
+    function clamp(value, low, high) {
+      return Math.max(low, Math.min(high, value));
+    }
+    function renderStepLabels(steps) {
+      const labels = steps.slice(1).map((step, index) => {
+        const active = metricState.step === index + 1 ? "active" : "";
+        const title = step.dataset.stepTitle || `Step ${index + 1}`;
+        return `<span class="step-label ${active}" title="${title}">${index + 1}</span>`;
+      }).join("");
+      document.getElementById("stepLabels").innerHTML = labels;
+    }
+    function updateMetricGuide() {
+      const steps = guideSteps();
+      const maxIndex = Math.max(0, steps.length - 1);
+      metricState.step = clamp(metricState.step, 0, maxIndex);
+      document.body.classList.toggle("landing-mode", metricState.step === 0);
+      steps.forEach((step, index) => step.classList.toggle("active", index === metricState.step));
+      const guideTotal = Math.max(1, maxIndex);
+      const guideIndex = Math.max(1, metricState.step);
+      const title = steps[metricState.step]?.dataset.stepTitle || "Metric Guide";
+      const count = metricState.step === 0 ? "Ready when you are" : `Step ${guideIndex} of ${guideTotal}`;
+      document.getElementById("progressTitle").textContent = title;
+      document.getElementById("progressCount").textContent = count;
+      document.getElementById("stepStatus").textContent = count;
+      document.getElementById("progressFill").style.width = `${metricState.step === 0 ? 0 : (guideIndex / guideTotal) * 100}%`;
+      document.getElementById("prevStep").disabled = metricState.step === 0;
+      document.getElementById("nextStep").textContent = metricState.step === 0 ? "Start with word stats" : (metricState.step === maxIndex ? "Start again" : "Next");
+      renderStepLabels(steps);
+    }
+    function moveMetricGuide(delta) {
+      const maxIndex = guideSteps().length - 1;
+      if (metricState.step === maxIndex && delta > 0) {
+        metricState.step = 0;
+        updateMetricGuide();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      metricState.step = clamp(metricState.step + delta, 0, maxIndex);
+      updateMetricGuide();
+      if (delta > 0) window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    function initMetricGuide() {
+      const hashStep = hashSteps[window.location.hash] || 0;
+      metricState.step = hashStep;
+      document.getElementById("metricStart").addEventListener("click", () => moveMetricGuide(1));
+      document.getElementById("prevStep").addEventListener("click", () => moveMetricGuide(-1));
+      document.getElementById("nextStep").addEventListener("click", () => moveMetricGuide(1));
+      updateMetricGuide();
+      if (hashStep > 0) setTimeout(() => window.scrollTo(0, 0), 0);
+    }
+    initMetricGuide();
+  </script>
+</body>
+</html>

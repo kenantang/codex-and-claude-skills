@@ -51,6 +51,29 @@ TEXT_EXTENSIONS = {
     ".yml",
 }
 
+CLAUDE_RUNTIME_STATE_DIRS = {
+    "debug",
+    "file-history",
+    "ide",
+    "projects",
+    "shell-snapshots",
+    "statsig",
+    "todos",
+}
+CLAUDE_RUNTIME_STATE_FILES = {
+    "config.json",
+    "history.jsonl",
+    "installed_plugins.json",
+    "settings.local.json",
+    "stats-cache.json",
+}
+TOKEN_PATTERNS = [
+    re.compile(rb"sk-ant-[A-Za-z0-9_-]{20,}"),
+    re.compile(rb"sk-proj-[A-Za-z0-9_-]{20,}"),
+    re.compile(rb"ghp_[A-Za-z0-9]{20,}"),
+    re.compile(rb"github_pat_[A-Za-z0-9_]{20,}"),
+]
+
 
 def read_tsv(path: Path) -> list[dict[str, str]]:
     with path.open(newline="", encoding="utf-8") as handle:
@@ -164,6 +187,33 @@ def main() -> int:
         note("binary/NUL-byte files", f"{len(nul_byte_files)} files contain NUL bytes; treated as binary/support artifacts", results)
     check(not utf8_failures, "UTF-8 text files", "all recognized text files decode as UTF-8", ", ".join(utf8_failures[:20]), results)
 
+    claude_state_files = []
+    secret_pattern_files = []
+    for path in [ROOT / "README.md", ROOT / ".gitignore", *collection_files]:
+        relative_parts = path.relative_to(ROOT).parts
+        if ".claude" in relative_parts:
+            state_dir_found = any(part in CLAUDE_RUNTIME_STATE_DIRS for part in relative_parts)
+            state_file_found = path.name in CLAUDE_RUNTIME_STATE_FILES
+            if state_dir_found or state_file_found:
+                claude_state_files.append(str(path.relative_to(ROOT)))
+        data = path.read_bytes()
+        if any(pattern.search(data) for pattern in TOKEN_PATTERNS):
+            secret_pattern_files.append(str(path.relative_to(ROOT)))
+    check(
+        not claude_state_files,
+        "Claude runtime state excluded",
+        "no local Claude runtime state/config files found in the collection tree",
+        "; ".join(claude_state_files[:20]),
+        results,
+    )
+    check(
+        not secret_pattern_files,
+        "obvious secret token patterns",
+        "no Anthropic, OpenAI, or GitHub token-looking strings found in repository content",
+        "; ".join(secret_pattern_files[:20]),
+        results,
+    )
+
     expected_skill_count = int((COLLECTION / "SKILL_COUNT.txt").read_text(encoding="utf-8").strip())
     check(len(skill_files) == expected_skill_count, "SKILL.md count", f"{len(skill_files)} matches SKILL_COUNT.txt", f"found {len(skill_files)}, SKILL_COUNT.txt says {expected_skill_count}", results)
     check(len(source_dirs) == 33, "source directory count", "33 source directories found", f"found {len(source_dirs)} source directories", results)
@@ -194,6 +244,32 @@ def main() -> int:
 
     quality = read_tsv(COLLECTION / "QUALITY_SCORECARD.tsv")
     check(sorted(row["source"] for row in quality) == source_dir_names, "QUALITY_SCORECARD coverage", "QUALITY_SCORECARD.tsv covers all sources", "QUALITY_SCORECARD.tsv source coverage differs", results)
+    score_columns = [
+        "grounding_score_1_5",
+        "operational_depth_score_1_5",
+        "validation_score_1_5",
+        "maintenance_score_1_5",
+        "adoption_score_1_5",
+        "specificity_score_1_5",
+        "caution_score_1_5",
+    ]
+    score_ranges_ok = all(
+        1 <= int(row[column]) <= 5
+        for row in quality
+        for column in score_columns
+    ) and all(0 <= float(row["overall_quality_score_0_100"]) <= 100 for row in quality)
+    check(score_ranges_ok, "formula score ranges", "all quality scores are within 1-5 or 0-100 bounds", "one or more quality scores are outside expected bounds", results)
+
+    quality_components = read_tsv(COLLECTION / "QUALITY_SCORE_COMPONENTS.tsv")
+    component_metrics = {"grounding", "depth", "validation", "maintenance", "adoption", "specificity", "caution", "overall_quality"}
+    components_by_source: dict[str, set[str]] = {}
+    for row in quality_components:
+        components_by_source.setdefault(row["source"], set()).add(row["metric"])
+    component_ok = sorted(components_by_source) == source_dir_names and all(metrics == component_metrics for metrics in components_by_source.values())
+    check(component_ok, "QUALITY_SCORE_COMPONENTS coverage", "component table has all 8 formula metrics for all sources", "component table coverage differs from source list or metric set", results)
+
+    selection_notes = read_tsv(COLLECTION / "SOURCE_SELECTION_NOTES.tsv")
+    check(sorted(row["source"] for row in selection_notes) == source_dir_names, "SOURCE_SELECTION_NOTES coverage", "selection notes cover all sources", "selection notes source coverage differs", results)
 
     area_counts = read_tsv(COLLECTION / "AREA_COUNTS.tsv")
     check(sum(int(row["skill_count"]) for row in area_counts) == expected_skill_count, "AREA_COUNTS total", "area counts sum to 1066", "area counts do not sum to 1066", results)
@@ -210,20 +286,25 @@ def main() -> int:
                 link_failures.append(f"{path.relative_to(ROOT)} -> {link}")
     check(not link_failures, "authored Markdown links", "all local Markdown links resolve", "; ".join(link_failures[:20]), results)
 
-    dashboard = COLLECTION / "visualizations" / "index.html"
-    dashboard_text = dashboard.read_text(encoding="utf-8")
-    match = re.search(r'<script id="skill-data" type="application/json">(.*?)</script>', dashboard_text)
+    visual_atlas = COLLECTION / "visualizations" / "index.html"
+    visual_atlas_text = visual_atlas.read_text(encoding="utf-8")
+    match = re.search(r'<script id="skill-data" type="application/json">(.*?)</script>', visual_atlas_text)
     if match:
         payload = json.loads(match.group(1))
-        dashboard_detail = (
+        visual_atlas_detail = (
             f"{len(payload['sources'])} sources, {len(payload['area_columns'])} areas, "
             f"{len(payload['similarity_edges'])} similarity edges, {len(payload['style_axes'])} style rows, "
             f"{len(payload['routing'])} routing rows"
         )
-        dashboard_ok = len(payload["sources"]) == 33 and len(payload["area_columns"]) == 12 and len(payload["routing"]) == 15
-        check(dashboard_ok, "dashboard embedded data", dashboard_detail, dashboard_detail, results)
+        visual_atlas_ok = len(payload["sources"]) == 33 and len(payload["area_columns"]) == 12 and len(payload["routing"]) == 15
+        check(visual_atlas_ok, "Visual Atlas embedded data", visual_atlas_detail, visual_atlas_detail, results)
     else:
-        check(False, "dashboard embedded data", "", "embedded JSON payload not found", results)
+        check(False, "Visual Atlas embedded data", "", "embedded JSON payload not found", results)
+
+    metrics_page = COLLECTION / "visualizations" / "metrics.html"
+    metrics_text = metrics_page.read_text(encoding="utf-8")
+    metrics_ok = "QUALITY_SCORE_COMPONENTS.tsv" in metrics_text and "formula index" in metrics_text and "0-100 -&gt; 1-5" in metrics_text
+    check(metrics_ok, "Metric Guide formula disclosure", "metrics.html exposes formula score provenance and component table references", "metrics.html does not show the expected formula provenance text", results)
 
     duplicate_names = Counter(row["skill_name"] for row in skill_analysis)
     duplicate_name_count = sum(1 for _, count in duplicate_names.items() if count > 1)
@@ -241,8 +322,15 @@ def main() -> int:
             COLLECTION / "WORKFLOW_ORDER_ANALYSIS.md",
             COLLECTION / "MERGE_COMPATIBILITY_ANALYSIS.md",
             COLLECTION / "FINAL_AUDIT_REPORT.md",
+            COLLECTION / "QUALITY_SCORECARD.tsv",
+            COLLECTION / "QUALITY_SCORE_COMPONENTS.tsv",
+            COLLECTION / "SOURCE_SELECTION_NOTES.tsv",
             COLLECTION / "visualizations" / "index.html",
+            COLLECTION / "visualizations" / "metrics.html",
             COLLECTION / "scripts" / "generate_visual_dashboard.py",
+            COLLECTION / "scripts" / "generate_metric_guide.py",
+            COLLECTION / "scripts" / "generate_reproducible_scorecard.py",
+            COLLECTION / "scripts" / "generate_skillset_spectrums.py",
             COLLECTION / "scripts" / "final_quality_check.py",
         ]
         if path.exists()

@@ -1,0 +1,34 @@
+source	best_for	selection_caveat
+Imbad0202__academic-research-skills	Integrity-gated paper pipeline, verification-heavy drafting/review	You want lightweight editing help without strict gates, ledgers, and process overhead.
+Ar9av__PaperOrchestra	Agentic AI-paper construction from structured idea/experiment logs	You do not have structured experiment logs or do not want paper-generation orchestration.
+HaykTarkhanyan__dst_research	Scientific figures, tables, slides, or visual outputs	You need a different primary area than this source emphasizes.
+Yuan1z0825__nature-skills	Nature-style prose, publication figures, data-availability statements	You need a broad end-to-end research operating system rather than compact Nature-specific skills.
+K-Dense-AI__claude-scientific-skills	Broad Claude-oriented scientific tool/database skill coverage	You only need academic writing guidance; many skills are tool integrations.
+K-Dense-AI__scientific-agent-skills	Broad scientific tool/database skill coverage across many disciplines	You only need academic writing guidance; many skills are tool integrations.
+K-Dense-AI__claude-scientific-writer	Scientific writing plus supporting tool skills	You need a different primary area than this source emphasizes.
+lingzhi227__agent-research-skills	Academic lifecycle automation with literature, LaTeX, citations, review scripts	You want polished journal-specific prose guidance rather than many lifecycle utilities.
+kjgarza__marketplace-claude	Literature search, review, and synthesis	You need a different primary area than this source emphasizes.
+bytedance__deer-flow	Citation, bibliography, LaTeX, or reference checking	You need reported empirical validation rather than a useful but mostly untested workflow.
+NousResearch__hermes-agent	Literature search, review, and synthesis	You need reported empirical validation rather than a useful but mostly untested workflow.
+flonat__claude-research	Citation, bibliography, LaTeX, or reference checking	You need a different primary area than this source emphasizes.
+kgraph57__paper-writer-skill	Medical/scientific IMRAD paper writing lifecycle	You need a different primary area than this source emphasizes.
+Boom5426__Nature-Paper-Skills	Nature-series manuscript workflow, submission audit, rebuttal, venue fit	Your target is not journal-style manuscript work or you want a tiny prompt-only skill.
+wanshuiyin__Auto-claude-code-research-in-sleep	Autonomous ML research workflow, idea discovery, cross-model review loops	You are not comfortable auditing autonomous multi-model research loops closely.
+luwill__research-skills	Research proposal, medical imaging review, slide deck support	You need reported empirical validation rather than a useful but mostly untested workflow.
+rand__cc-polymath	Multi-step research workflow orchestration	You need a different primary area than this source emphasizes.
+jkitchin__skillz	Scientific figures, tables, slides, or visual outputs	You need a different primary area than this source emphasizes.
+jamditis__claude-skills-journalism	Scientific figures, tables, slides, or visual outputs	You need reported empirical validation rather than a useful but mostly untested workflow.
+pur3v4d3r__pur3-pkb-codebase	Scientific figures, tables, slides, or visual outputs	You need a small, directly auditable writing skill; this is broad and mixed-purpose.
+AI-4-Phi__PhilLit	Philosophy literature review and philosophy-specific search	You need reported empirical validation rather than a useful but mostly untested workflow.
+Sologa__codex-pipeline	Scientific figures, tables, slides, or visual outputs	You need a small, directly auditable writing skill; this is broad and mixed-purpose.
+Master-cai__Research-Paper-Writing-Skills	Focused ML/CV/NLP paper writing guidance	You need reported empirical validation rather than a useful but mostly untested workflow.
+shubhamsaboo__awesome-llm-apps	Literature search, review, and synthesis	You need reported empirical validation rather than a useful but mostly untested workflow.
+yananlong__codex-skills	Reviewer simulation, rebuttal, critique, or revision planning	You need reported empirical validation rather than a useful but mostly untested workflow.
+endigo__claude-skills	Reviewer simulation, rebuttal, critique, or revision planning	You need reported empirical validation rather than a useful but mostly untested workflow.
+kesslerio__academic-deep-research-clawhub-skill	Transparent deep research with APA-style citations and evidence hierarchy	You need reported empirical validation rather than a useful but mostly untested workflow.
+andrehuang__research-companion	Research strategy, idea triage, and project choice	You need reported empirical validation rather than a useful but mostly untested workflow.
+TerryTong-Git__AstraBashControl-backup	Citation, bibliography, LaTeX, or reference checking	You need reported empirical validation rather than a useful but mostly untested workflow.
+ihmorol__unsw-nb15-handling-binary-multiclass-ids	Reviewer simulation, rebuttal, critique, or revision planning	You need reported empirical validation rather than a useful but mostly untested workflow.
+ymx10086__ResearchClaw	Research assistant workflows: arXiv, citation network, summaries, literature review	You need reported empirical validation rather than a useful but mostly untested workflow.
+joshuaroll__research-skills	Citation, bibliography, LaTeX, or reference checking	You need reported empirical validation rather than a useful but mostly untested workflow.
+chrisblattman__claudeblattman	Academic productivity and professor-style Claude slash-command workflows	You need standard SKILL.md packaging or strong academic-guideline grounding.

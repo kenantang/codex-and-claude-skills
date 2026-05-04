@@ -2,7 +2,9 @@
 
 This directory is a non-activated collection of public Codex, Claude Code, and SKILL.md-compatible skill files related to academic research. I broadened the collection after the second search pass and included the two Nature repositories you flagged.
 
-Nothing here has been installed into `~/.claude`, `~/.codex`, or any active agent directory, and no skill scripts were run. The analysis below is based on local file inspection plus GitHub repository pages/API snapshots collected on 2026-05-03.
+Nothing here has been installed into `~/.claude`, `~/.codex`, or any active agent directory, and no skill scripts were run. The analysis below is based on local file inspection plus GitHub repository pages/API snapshots collected on 2026-05-03. The current quality scores are reproducible formula indices derived from the local audit tables, not LLM-judge ratings.
+
+The tracked source archive keeps reusable upstream skill files, agents, docs, references, scripts, templates, and assets. Local Claude runtime state from upstream archives is excluded, including config files, file history, IDE locks, shell snapshots, stats caches, and todo/history logs.
 
 ## Inventory
 
@@ -21,7 +23,9 @@ Main audit tables:
 - `AREA_COUNTS.tsv` - area distribution.
 - `SOURCES.tsv` - collected upstream source list.
 - `SKILLSET_SPECTRUMS.md` - selection guide with quality tiers, use-case recommendations, similarity clusters, and comparison spectrums.
-- `QUALITY_SCORECARD.tsv` - heuristic quality scorecard by source.
+- `QUALITY_SCORECARD.tsv` - formula-derived quality scorecard by source.
+- `QUALITY_SCORE_COMPONENTS.tsv` - formula, normalized component values, score band, and 0-100 index for each source/metric pair.
+- `SOURCE_SELECTION_NOTES.tsv` - reader-facing "best for" and selection-caveat labels kept separate from the numeric formulas.
 - `SELECTION_PRIORITY.tsv` - practical starting priority for reusable defaults, broad libraries, and situational sources.
 - `USE_CASE_RECOMMENDATIONS.tsv` - ranked sources by academic workflow.
 - `AREA_BY_SOURCE.tsv` - source-by-area matrix.
@@ -38,8 +42,12 @@ Main audit tables:
 - `MERGE_CONFLICT_MATRIX.tsv` - likely merge conflicts by severity with mitigation strategies.
 - `MERGE_COVERAGE_PLAN.tsv` - area coverage, merge risks, recommended roles, and representative sources.
 - `MERGE_CANONICAL_ROUTING.tsv` - suggested primary/default sources by user intent and sources to avoid running together.
-- `visualizations/index.html` - standalone guided dashboard with a landing snapshot, linear progress bar, shortlist map, quality evidence, coverage comparison, wording/style view, workflow-order view, and merge-safety step.
-- `scripts/generate_visual_dashboard.py` - reproducible generator for the visual dashboard.
+- `visualizations/index.html` - standalone guided Visual Atlas with a landing snapshot, linear progress bar, shortlist map, quality evidence, coverage comparison, wording/style view, workflow-order view, and merge-safety step.
+- `visualizations/metrics.html` - standalone step-wise Metric Guide that starts with word/cue-density statistics, then shows source excerpts, formula components, score scales, and context caveats.
+- `scripts/generate_reproducible_scorecard.py` - reproducible generator for `QUALITY_SCORECARD.tsv` and `QUALITY_SCORE_COMPONENTS.tsv`.
+- `scripts/generate_skillset_spectrums.py` - reproducible generator for `SKILLSET_SPECTRUMS.md`.
+- `scripts/generate_metric_guide.py` - reproducible generator for the Metric Guide.
+- `scripts/generate_visual_dashboard.py` - reproducible generator for the Visual Atlas.
 - `FINAL_AUDIT_REPORT.md` - final human-readable QA summary.
 - `FINAL_AUDIT_CHECKS.json` - machine-readable full-tree check output.
 - `scripts/final_quality_check.py` - reproducible final audit checker.
@@ -61,7 +69,7 @@ For workflow-order comparison, use `WORKFLOW_ORDER_ANALYSIS.md`. It answers whic
 
 For merge planning, use `MERGE_COMPATIBILITY_ANALYSIS.md`. It answers whether a flat merge is safe, where skills would conflict, which sources should be treated as primary defaults versus support libraries, and what routing rules would make a merged stack more coherent.
 
-For visual exploration, open `visualizations/index.html`. It is generated from the analysis TSVs, uses blue/grey interactive plots with legend-hover highlighting on the dense maps, and does not activate or run any collected skill.
+For visual exploration, open `visualizations/index.html`. It is generated from the analysis TSVs, uses blue/grey interactive plots with legend-hover highlighting on the dense maps, and does not activate or run any collected skill. For metric definitions, start with `visualizations/metrics.html`; it follows the logic from word statistics to excerpts, formula components, score scales, and repository context, with `Next` returning each new step to the top of the page.
 
 For the final wrap-up QA pass, read `FINAL_AUDIT_REPORT.md`; the detailed machine-readable check output is `FINAL_AUDIT_CHECKS.json`.
 

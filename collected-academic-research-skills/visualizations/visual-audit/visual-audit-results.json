@@ -1,0 +1,1833 @@
+{
+  "generated_at": "2026-05-03T17:20:58-0700",
+  "chrome": "Google Chrome 147.0.7727.138",
+  "method": "Chrome --headless=new --screenshot with generated audit step pages",
+  "cases": [
+    {
+      "case": "index-landing-desktop",
+      "kind": "dashboard",
+      "step": 0,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-landing-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        237.8,
+        241.3,
+        245.9
+      ],
+      "non_white_fraction": 0.9973,
+      "dark_fraction": 0.0182,
+      "blueish_fraction": 0.0378,
+      "top_colors": [
+        {
+          "count": 1371127,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 24525,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 6261,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 3337,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 2648,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 1584,
+          "rgb": [
+            83,
+            97,
+            115
+          ]
+        },
+        {
+          "count": 1543,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 1252,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        }
+      ],
+      "file_size_bytes": 68043
+    },
+    {
+      "case": "index-lane-desktop",
+      "kind": "dashboard",
+      "step": 1,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-lane-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        239.3,
+        242.9,
+        247.6
+      ],
+      "non_white_fraction": 0.9871,
+      "dark_fraction": 0.0116,
+      "blueish_fraction": 0.0948,
+      "top_colors": [
+        {
+          "count": 1266659,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 84596,
+          "rgb": [
+            234,
+            242,
+            251
+          ]
+        },
+        {
+          "count": 13912,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 9756,
+          "rgb": [
+            225,
+            231,
+            239
+          ]
+        },
+        {
+          "count": 8713,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 8041,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 3422,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 2994,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "file_size_bytes": 68941
+    },
+    {
+      "case": "index-shortlist-desktop",
+      "kind": "dashboard",
+      "step": 2,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-shortlist-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        241.6,
+        244.6,
+        248.4
+      ],
+      "non_white_fraction": 0.724,
+      "dark_fraction": 0.0051,
+      "blueish_fraction": 0.0452,
+      "top_colors": [
+        {
+          "count": 844625,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 220414,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 170872,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 23903,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 16523,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 14471,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        },
+        {
+          "count": 12718,
+          "rgb": [
+            240,
+            243,
+            247
+          ]
+        },
+        {
+          "count": 9766,
+          "rgb": [
+            231,
+            237,
+            245
+          ]
+        }
+      ],
+      "file_size_bytes": 84680
+    },
+    {
+      "case": "index-map-desktop",
+      "kind": "dashboard",
+      "step": 3,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-map-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        242.9,
+        245.6,
+        248.7
+      ],
+      "non_white_fraction": 0.3237,
+      "dark_fraction": 0.0043,
+      "blueish_fraction": 0.0482,
+      "top_colors": [
+        {
+          "count": 769739,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 320058,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 195382,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 10496,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        },
+        {
+          "count": 10092,
+          "rgb": [
+            240,
+            243,
+            247
+          ]
+        },
+        {
+          "count": 10086,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 8184,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 7237,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 102484
+    },
+    {
+      "case": "index-quality-desktop",
+      "kind": "dashboard",
+      "step": 4,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-quality-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        241.3,
+        244.3,
+        248.1
+      ],
+      "non_white_fraction": 0.7028,
+      "dark_fraction": 0.0059,
+      "blueish_fraction": 0.089,
+      "top_colors": [
+        {
+          "count": 747787,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 266454,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 155177,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 73129,
+          "rgb": [
+            237,
+            242,
+            248
+          ]
+        },
+        {
+          "count": 23964,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 16525,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 14869,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        },
+        {
+          "count": 13260,
+          "rgb": [
+            240,
+            243,
+            247
+          ]
+        }
+      ],
+      "file_size_bytes": 89875
+    },
+    {
+      "case": "index-coverage-desktop",
+      "kind": "dashboard",
+      "step": 5,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-coverage-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        241.1,
+        244.2,
+        248.2
+      ],
+      "non_white_fraction": 0.7488,
+      "dark_fraction": 0.005,
+      "blueish_fraction": 0.0456,
+      "top_colors": [
+        {
+          "count": 880665,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 198625,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 156853,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 23906,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 16522,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 14321,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        },
+        {
+          "count": 12518,
+          "rgb": [
+            240,
+            243,
+            247
+          ]
+        },
+        {
+          "count": 12387,
+          "rgb": [
+            231,
+            237,
+            245
+          ]
+        }
+      ],
+      "file_size_bytes": 88699
+    },
+    {
+      "case": "index-style-desktop",
+      "kind": "dashboard",
+      "step": 6,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-style-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        237.6,
+        241.3,
+        245.9
+      ],
+      "non_white_fraction": 0.6946,
+      "dark_fraction": 0.0077,
+      "blueish_fraction": 0.1559,
+      "top_colors": [
+        {
+          "count": 622723,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 315527,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 118109,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 41736,
+          "rgb": [
+            231,
+            237,
+            245
+          ]
+        },
+        {
+          "count": 23902,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 21946,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 16525,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 15466,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        }
+      ],
+      "file_size_bytes": 114436
+    },
+    {
+      "case": "index-workflow-desktop",
+      "kind": "dashboard",
+      "step": 7,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-workflow-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        241.6,
+        244.3,
+        247.6
+      ],
+      "non_white_fraction": 0.4141,
+      "dark_fraction": 0.0068,
+      "blueish_fraction": 0.1446,
+      "top_colors": [
+        {
+          "count": 835876,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 316218,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 102994,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 18082,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 16362,
+          "rgb": [
+            221,
+            231,
+            242
+          ]
+        },
+        {
+          "count": 10463,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        },
+        {
+          "count": 10103,
+          "rgb": [
+            240,
+            243,
+            247
+          ]
+        },
+        {
+          "count": 10101,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        }
+      ],
+      "file_size_bytes": 166288
+    },
+    {
+      "case": "index-final-desktop",
+      "kind": "dashboard",
+      "step": 8,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-final-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        241.3,
+        243.9,
+        247.0
+      ],
+      "non_white_fraction": 0.3826,
+      "dark_fraction": 0.0083,
+      "blueish_fraction": 0.0679,
+      "top_colors": [
+        {
+          "count": 435599,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 414491,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 316155,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 23314,
+          "rgb": [
+            231,
+            237,
+            245
+          ]
+        },
+        {
+          "count": 15348,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 11439,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 11034,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        },
+        {
+          "count": 10636,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        }
+      ],
+      "file_size_bytes": 150249
+    },
+    {
+      "case": "index-landing-mobile",
+      "kind": "dashboard",
+      "step": 0,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-landing-mobile.png",
+      "width": 390,
+      "height": 844,
+      "mean_rgb": [
+        219.6,
+        226.6,
+        234.6
+      ],
+      "non_white_fraction": 0.9893,
+      "dark_fraction": 0.0362,
+      "blueish_fraction": 0.1665,
+      "top_colors": [
+        {
+          "count": 257841,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 17832,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 10624,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 3237,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 3222,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 1604,
+          "rgb": [
+            242,
+            245,
+            250
+          ]
+        },
+        {
+          "count": 1589,
+          "rgb": [
+            83,
+            97,
+            115
+          ]
+        },
+        {
+          "count": 1241,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 47064
+    },
+    {
+      "case": "index-map-mobile",
+      "kind": "dashboard",
+      "step": 3,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-map-mobile.png",
+      "width": 390,
+      "height": 844,
+      "mean_rgb": [
+        240.5,
+        243.0,
+        246.2
+      ],
+      "non_white_fraction": 0.4329,
+      "dark_fraction": 0.0098,
+      "blueish_fraction": 0.0701,
+      "top_colors": [
+        {
+          "count": 133371,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 94459,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 49179,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 4072,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 3492,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 2430,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 2088,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        },
+        {
+          "count": 2073,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        }
+      ],
+      "file_size_bytes": 54677
+    },
+    {
+      "case": "index-final-mobile",
+      "kind": "dashboard",
+      "step": 8,
+      "path": "collected-academic-research-skills/visualizations/visual-audit/index-final-mobile.png",
+      "width": 390,
+      "height": 844,
+      "mean_rgb": [
+        237.4,
+        240.2,
+        243.7
+      ],
+      "non_white_fraction": 0.4812,
+      "dark_fraction": 0.0159,
+      "blueish_fraction": 0.0809,
+      "top_colors": [
+        {
+          "count": 138194,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 94327,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 29673,
+          "rgb": [
+            248,
+            250,
+            252
+          ]
+        },
+        {
+          "count": 4114,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 3338,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 3297,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 3196,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 2949,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        }
+      ],
+      "file_size_bytes": 58617
+    },
+    {
+      "case": "metrics-landing-desktop",
+      "kind": "metric-guide",
+      "anchor": "",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-landing-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        237.6,
+        241.0,
+        245.4
+      ],
+      "non_white_fraction": 0.8768,
+      "dark_fraction": 0.0152,
+      "blueish_fraction": 0.0558,
+      "top_colors": [
+        {
+          "count": 1159882,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 175558,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 18386,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 9725,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 6181,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 5746,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 4695,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 2534,
+          "rgb": [
+            38,
+            55,
+            77
+          ]
+        }
+      ],
+      "file_size_bytes": 117642
+    },
+    {
+      "case": "metrics-scoring-desktop",
+      "kind": "metric-guide",
+      "anchor": "#scoring",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-scoring-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        235.2,
+        239.1,
+        244.1
+      ],
+      "non_white_fraction": 0.7924,
+      "dark_fraction": 0.0119,
+      "blueish_fraction": 0.2886,
+      "top_colors": [
+        {
+          "count": 709024,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 295200,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 190764,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 115673,
+          "rgb": [
+            237,
+            242,
+            248
+          ]
+        },
+        {
+          "count": 14749,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 11087,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 7182,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 5753,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        }
+      ],
+      "file_size_bytes": 196681
+    },
+    {
+      "case": "metrics-scoring-tall-desktop",
+      "kind": "metric-guide",
+      "anchor": "#scoring",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-scoring-tall-desktop.png",
+      "width": 1440,
+      "height": 1600,
+      "mean_rgb": [
+        237.5,
+        240.9,
+        245.4
+      ],
+      "non_white_fraction": 0.6515,
+      "dark_fraction": 0.0097,
+      "blueish_fraction": 0.2447,
+      "top_colors": [
+        {
+          "count": 914642,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 615556,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 295971,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 181034,
+          "rgb": [
+            246,
+            249,
+            252
+          ]
+        },
+        {
+          "count": 115673,
+          "rgb": [
+            237,
+            242,
+            248
+          ]
+        },
+        {
+          "count": 22182,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 14178,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 12762,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 296589
+    },
+    {
+      "case": "metrics-density-desktop",
+      "kind": "metric-guide",
+      "anchor": "#density",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-density-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        233.8,
+        237.8,
+        242.8
+      ],
+      "non_white_fraction": 0.8032,
+      "dark_fraction": 0.0179,
+      "blueish_fraction": 0.3082,
+      "top_colors": [
+        {
+          "count": 696885,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 279587,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 212393,
+          "rgb": [
+            237,
+            242,
+            248
+          ]
+        },
+        {
+          "count": 104840,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 15452,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 14809,
+          "rgb": [
+            38,
+            55,
+            77
+          ]
+        },
+        {
+          "count": 8828,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 7916,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 202434
+    },
+    {
+      "case": "metrics-formula-desktop",
+      "kind": "metric-guide",
+      "anchor": "#formula",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-formula-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        238.2,
+        241.5,
+        245.6
+      ],
+      "non_white_fraction": 0.6388,
+      "dark_fraction": 0.0115,
+      "blueish_fraction": 0.1435,
+      "top_colors": [
+        {
+          "count": 690280,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 513524,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 41222,
+          "rgb": [
+            237,
+            242,
+            248
+          ]
+        },
+        {
+          "count": 34486,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 12396,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        },
+        {
+          "count": 9816,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 8890,
+          "rgb": [
+            238,
+            243,
+            248
+          ]
+        },
+        {
+          "count": 8692,
+          "rgb": [
+            223,
+            233,
+            244
+          ]
+        }
+      ],
+      "file_size_bytes": 145357
+    },
+    {
+      "case": "metrics-context-desktop",
+      "kind": "metric-guide",
+      "anchor": "#context",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-context-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "mean_rgb": [
+        239.2,
+        242.1,
+        245.8
+      ],
+      "non_white_fraction": 0.6262,
+      "dark_fraction": 0.0123,
+      "blueish_fraction": 0.1208,
+      "top_colors": [
+        {
+          "count": 707297,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 531878,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 44151,
+          "rgb": [
+            237,
+            242,
+            248
+          ]
+        },
+        {
+          "count": 39180,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 11940,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 11726,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 9465,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 9306,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 168577
+    },
+    {
+      "case": "metrics-landing-mobile",
+      "kind": "metric-guide",
+      "anchor": "",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-landing-mobile.png",
+      "width": 390,
+      "height": 844,
+      "mean_rgb": [
+        222.5,
+        229.2,
+        236.8
+      ],
+      "non_white_fraction": 0.9465,
+      "dark_fraction": 0.0242,
+      "blueish_fraction": 0.1459,
+      "top_colors": [
+        {
+          "count": 242630,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 17303,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 16716,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 7002,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 4352,
+          "rgb": [
+            243,
+            246,
+            250
+          ]
+        },
+        {
+          "count": 2340,
+          "rgb": [
+            242,
+            245,
+            249
+          ]
+        },
+        {
+          "count": 2097,
+          "rgb": [
+            83,
+            97,
+            115
+          ]
+        },
+        {
+          "count": 1460,
+          "rgb": [
+            241,
+            244,
+            248
+          ]
+        }
+      ],
+      "file_size_bytes": 51195
+    },
+    {
+      "case": "metrics-scoring-mobile",
+      "kind": "metric-guide",
+      "anchor": "#scoring",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-scoring-mobile.png",
+      "width": 390,
+      "height": 844,
+      "mean_rgb": [
+        231.7,
+        235.7,
+        241.0
+      ],
+      "non_white_fraction": 0.8608,
+      "dark_fraction": 0.024,
+      "blueish_fraction": 0.179,
+      "top_colors": [
+        {
+          "count": 216914,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 45052,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 26249,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 5192,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 3591,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 2152,
+          "rgb": [
+            38,
+            55,
+            77
+          ]
+        },
+        {
+          "count": 1874,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 1459,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 61340
+    },
+    {
+      "case": "metrics-density-mobile",
+      "kind": "metric-guide",
+      "anchor": "#density",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-density-mobile.png",
+      "width": 390,
+      "height": 844,
+      "mean_rgb": [
+        234.9,
+        238.4,
+        243.2
+      ],
+      "non_white_fraction": 0.7863,
+      "dark_fraction": 0.0186,
+      "blueish_fraction": 0.1931,
+      "top_colors": [
+        {
+          "count": 187721,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 69295,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 35849,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 3923,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 3173,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 2252,
+          "rgb": [
+            225,
+            231,
+            239
+          ]
+        },
+        {
+          "count": 1698,
+          "rgb": [
+            38,
+            55,
+            77
+          ]
+        },
+        {
+          "count": 1667,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 53660
+    },
+    {
+      "case": "metrics-formula-mobile",
+      "kind": "metric-guide",
+      "anchor": "#formula",
+      "path": "collected-academic-research-skills/visualizations/visual-audit/metrics-formula-mobile.png",
+      "width": 390,
+      "height": 844,
+      "mean_rgb": [
+        233.6,
+        237.6,
+        242.7
+      ],
+      "non_white_fraction": 0.8132,
+      "dark_fraction": 0.0186,
+      "blueish_fraction": 0.1848,
+      "top_colors": [
+        {
+          "count": 199496,
+          "rgb": [
+            244,
+            247,
+            251
+          ]
+        },
+        {
+          "count": 60339,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "count": 32957,
+          "rgb": [
+            231,
+            238,
+            247
+          ]
+        },
+        {
+          "count": 3665,
+          "rgb": [
+            23,
+            32,
+            51
+          ]
+        },
+        {
+          "count": 3077,
+          "rgb": [
+            93,
+            109,
+            130
+          ]
+        },
+        {
+          "count": 2442,
+          "rgb": [
+            31,
+            95,
+            153
+          ]
+        },
+        {
+          "count": 2033,
+          "rgb": [
+            38,
+            55,
+            77
+          ]
+        },
+        {
+          "count": 1567,
+          "rgb": [
+            213,
+            222,
+            234
+          ]
+        }
+      ],
+      "file_size_bytes": 52987
+    }
+  ]
+}

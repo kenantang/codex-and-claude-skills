@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a standalone visual dashboard for the collected academic skills."""
+"""Generate a standalone Visual Atlas for the collected academic skills."""
 
 from __future__ import annotations
 
@@ -143,17 +143,20 @@ def build_payload() -> dict[str, object]:
         }
         for row in read_tsv("TASK_STYLE_AXES.tsv")
     ]
-    recommendations = [
-        {
-            "use_case": row["use_case"],
-            "rank": as_int(row.get("rank")),
-            "source": row["source"],
-            "overall_quality": as_float(row.get("overall_quality_score_0_100")),
-            "best_for": row.get("best_for", ""),
-            "main_caveat": row.get("main_caveat", ""),
-        }
-        for row in read_tsv("USE_CASE_RECOMMENDATIONS.tsv")
-    ]
+    source_lookup = {str(source["source"]): source for source in sources}
+    recommendations = []
+    for row in read_tsv("USE_CASE_RECOMMENDATIONS.tsv"):
+        current_source = source_lookup.get(row["source"], {})
+        recommendations.append(
+            {
+                "use_case": row["use_case"],
+                "rank": as_int(row.get("rank")),
+                "source": row["source"],
+                "overall_quality": as_float(str(current_source.get("overall_quality")), as_float(row.get("overall_quality_score_0_100"))),
+                "best_for": str(current_source.get("best_for") or row.get("best_for", "")),
+                "main_caveat": row.get("main_caveat", ""),
+            }
+        )
     task_treatments = [
         {
             "task": row["task"],
@@ -209,38 +212,38 @@ def build_payload() -> dict[str, object]:
                 "low": "weakly grounded",
                 "high": "well grounded",
                 "definition": "How strongly the skill set anchors instructions in academic norms, evidence handling, source verification, checklists, protocols, or domain references.",
-                "caveat": "Heuristic local-text assessment. It rewards visible grounding cues and adjacent reference material, but it is not a disciplinary peer review.",
+                "caveat": "Formula-derived from grounding cue coverage, cue variety, reference-file density, and evidence-language density. It is still not disciplinary peer review.",
             },
             {
                 "key": "depth",
                 "label": "Operational depth",
                 "low": "prompt-like",
                 "high": "system-like",
-                "definition": "How much the skill set goes beyond prose instructions into structured workflows, gates, scripts, templates, agents, state, or artifact contracts.",
-                "caveat": "More machinery can help complex work, but it can also add friction. A high score is not automatically better for small edits.",
+                "definition": "How much the skill set goes beyond prose instructions into structured workflows, gates, support files, scripts, templates, agents, state, or artifact contracts.",
+                "caveat": "Formula-derived from design/workflow signals, support-file density, median length, artifact variety, and workflow-language density. More machinery can also add friction.",
             },
             {
                 "key": "validation",
                 "label": "Validation",
                 "low": "untested",
                 "high": "reported tests/results",
-                "definition": "Whether the repository reports tests, audits, benchmarks, validation examples, user studies, or concrete outcomes.",
-                "caveat": "This accepts source-reported evidence unless the collection separately reproduced it. Treat it as evidence visibility, not guaranteed performance.",
+                "definition": "Whether the collected files and recent repository notes contain test, audit, benchmark, validation, or result-reporting signals.",
+                "caveat": "Formula-derived from visible validation cue coverage, cue variety, and sampled commit keywords. It measures evidence visibility, not guaranteed performance.",
             },
             {
                 "key": "maintenance",
                 "label": "Maintenance",
                 "low": "quiet",
                 "high": "recently updated",
-                "definition": "Repository activity signal based on latest commit date, update frequency, and recent visible changes at collection time.",
-                "caveat": "Snapshot metric. Mirrors and copied packs can inherit activity patterns that do not mean every skill is actively maintained.",
+                "definition": "Repository activity signal based on latest commit date and sampled recent commit count at collection time.",
+                "caveat": "Formula-derived snapshot. Mirrors and copied packs can inherit activity patterns that do not mean every skill is actively maintained.",
             },
             {
                 "key": "adoption",
                 "label": "Adoption",
                 "low": "little public signal",
                 "high": "many stars/traffic",
-                "definition": "Public GitHub interest signal, primarily stars, with repository visibility considered in the scorecard.",
+                "definition": "Public GitHub interest signal based on log-scaled stars and forks in the repository snapshot.",
                 "caveat": "Popularity is not quality. New, niche, or private-use research skills may be strong despite low adoption.",
             },
             {
@@ -248,23 +251,23 @@ def build_payload() -> dict[str, object]:
                 "label": "Specificity",
                 "low": "broad/mixed",
                 "high": "focused",
-                "definition": "How clearly the skill set targets a domain, venue, workflow, or task instead of being a broad mixed library.",
-                "caveat": "High specificity helps selection and routing, but may reduce reuse outside the intended task.",
+                "definition": "How clearly the skill set concentrates in a domain, venue, workflow, or task instead of spreading across many areas.",
+                "caveat": "Formula-derived from dominant area share, active area count, and skill-count focus. High specificity helps routing but may reduce reuse.",
             },
             {
                 "key": "caution",
                 "label": "Caution",
                 "low": "lower caution",
                 "high": "higher caution",
-                "definition": "How much care is needed before activation or merging, considering trigger ambiguity, overlap, autonomy assumptions, local state, or conflict risk.",
-                "caveat": "High caution does not mean low value. It means the skill set should be routed, namespaced, reviewed, or used as a support library.",
+                "definition": "How much care is needed before activation or merging, considering duplicated names, breadth, automation language, and tool/API language.",
+                "caveat": "Formula-derived caution does not mean low value. It means the skill set should be routed, namespaced, reviewed, or used as a support library.",
             },
         ],
         "metric_definitions": {
             "overall_quality": {
                 "label": "Overall quality",
-                "definition": "Weighted summary score combining grounding, operational depth, validation, maintenance, adoption, specificity, and caution.",
-                "caveat": "A selection heuristic, not a benchmark. Use it to prioritize inspection, then check the underlying dimensions.",
+                "definition": "Weighted formula index combining grounding, operational depth, validation, maintenance, adoption, specificity, and inverse caution.",
+                "caveat": "A reproducible triage index, not a benchmark. Use it to prioritize inspection, then check the component formulas.",
             },
             "visible_sources": {
                 "label": "Visible source skill sets",
@@ -278,7 +281,7 @@ def build_payload() -> dict[str, object]:
             },
             "strong_sources": {
                 "label": "Strong sources",
-                "definition": "Count of visible source skill sets with an overall quality score of 80 or higher.",
+                "definition": "Count of visible source skill sets with a formula-derived overall quality index of 80 or higher.",
                 "caveat": "The threshold is a convenience for skimming; source fit still depends on task and merge context.",
             },
             "breadth": {
@@ -294,12 +297,12 @@ def build_payload() -> dict[str, object]:
             "style_guardrail": {
                 "label": "Guardrail language",
                 "definition": "Keyword density for constraints such as must, never, avoid, required, and similar instruction terms.",
-                "caveat": "Keyword heuristic per 1,000 words. It indicates style emphasis, not whether the guardrails are correct.",
+                "caveat": "Reproducible keyword-family density per 1,000 words. It indicates style emphasis, not whether the guardrails are correct.",
             },
             "style_evidence": {
                 "label": "Evidence language",
                 "definition": "Keyword density for claims, citations, verification, references, DOI, evidence, and related terms.",
-                "caveat": "Keyword heuristic. It can miss implicit evidence practices and can overcount repeated boilerplate.",
+                "caveat": "Reproducible keyword-family density. It can miss implicit evidence practices and can overcount repeated boilerplate.",
             },
             "style_workflow": {
                 "label": "Workflow language",
@@ -376,20 +379,23 @@ def initial_stats_html(payload: dict[str, object]) -> str:
 def write_readme() -> None:
     readme = """# Skill Collection Visualizations
 
-Open `index.html` in a browser to explore the visual dashboard.
+Open `index.html` in a browser to explore the Visual Atlas. Open `metrics.html` for the Metric Guide, an excerpt-driven companion that explains how the formula metrics are calculated from actual skill text and repository signals.
 
 Read `DESIGN_AUDIT.md` for the current structure audit, external design references, and rationale for the guided layout.
 
-The dashboard is generated from the local TSV analysis files. It uses a linear guided-reading design:
+Read `metrics.html` when a score label feels abstract. It is generated by `../scripts/generate_metric_guide.py` and illustrates quality dimensions, collection counters, repository signals, and wording/style metrics with formula components, short source excerpts, and calculation notes.
+
+The Visual Atlas is generated from the local TSV analysis files. It uses a linear guided-reading design:
 
 - Start with one task and a simple collection overview.
 - Use a true landing screen first: promise, visible statistics, and one primary action.
 - Then move through a fixed progress bar: lane choice, shortlist, map, quality evidence, coverage, wording, workflow order, and merge safety.
 - Keep 3-5 primary collection statistics visible on the first screen.
 - Keep expert tables, routing cards, and workflow edges behind expandable panels.
-- Use hover definitions for metric labels and score values, including scale and caveat notes.
+- Use hover definitions for metric labels and score values, including formula scale and caveat notes.
 - Use legend-hover highlighting on Step 3 and Step 8 to make similar blue dots distinguishable without adding extra colors.
 - Use "Start again" on the final step to return to the landing screen.
+- Keep the Metric Guide step-wise as well; its `Next` control should advance one explanation layer and return the reader to the top of the new step.
 
 The design follows patterns from document-collection visualization and HCI research: progressive disclosure, linear onboarding, overview plus details-on-demand, and the ability to hide irrelevant information. The visual theme intentionally stays within blue and grey so color does not imply unearned success/failure judgments. It is intentionally standalone and does not load external charting libraries.
 """
@@ -420,19 +426,37 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
     * { box-sizing: border-box; }
-    body { margin: 0; color: var(--ink); background: var(--bg); }
-    header {
+    body { margin: 0; color: var(--ink); background: var(--bg); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.5; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header,
+    .topbar {
       display: flex;
-      align-items: baseline;
-      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
       padding: 14px 28px;
       background: rgba(244,247,251,0.94);
       border-bottom: 1px solid var(--line);
       color: var(--ink);
+      backdrop-filter: blur(16px);
     }
-    header .kicker { color: #617084; font-size: 12px; text-transform: uppercase; letter-spacing: 0; font-weight: 850; }
-    h1 { margin: 0; font-size: 18px; line-height: 1.05; letter-spacing: 0; }
-    header p { display: none; }
+    .site-title { min-width: 0; color: #26374d; font-size: 15px; font-weight: 850; overflow-wrap: anywhere; }
+    nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; font-size: 13px; font-weight: 850; }
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 34px;
+      padding: 7px 11px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--accent);
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(27,31,35,0.06);
+    }
+    .nav-link:hover { border-color: #aebccd; text-decoration: none; }
     main { padding: 0 22px 48px; max-width: 1500px; margin: 0 auto; overflow-x: hidden; }
     body.landing-mode .guide-progress,
     body.landing-mode .guide-actions,
@@ -544,6 +568,7 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       font-size: clamp(42px, 5vw, 64px);
       line-height: 1.02;
       letter-spacing: 0;
+      overflow-wrap: anywhere;
     }
     .landing-copy {
       margin: 18px 0 0;
@@ -552,18 +577,31 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       font-size: 17px;
       line-height: 1.5;
     }
-    .landing-cta {
-      margin-top: 24px;
-      border: 1px solid var(--accent);
-      border-radius: 7px;
-      padding: 13px 18px;
-      background: var(--accent);
-      color: white;
+    .landing-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 15px;
+      background: var(--paper);
+      color: #26374d;
       font: inherit;
       font-weight: 850;
+      text-decoration: none;
       cursor: pointer;
+    }
+    .button.primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: white;
       box-shadow: 0 10px 22px rgba(31,95,153,0.16);
     }
+    .button.secondary { color: var(--accent); box-shadow: 0 8px 22px rgba(27,31,35,0.08); }
+    .button:hover { border-color: #aebccd; text-decoration: none; }
+    .button.primary:hover { border-color: var(--accent); }
     .guide-hero {
       display: grid;
       grid-template-columns: minmax(260px, 0.85fr) minmax(0, 1.15fr);
@@ -650,20 +688,20 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       -webkit-line-clamp: unset;
     }
     .guide-actions {
-      position: sticky;
-      bottom: 0;
-      z-index: 25;
+      position: static;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      padding: 12px 0;
+      padding: 0;
+      margin-top: 18px;
       background: transparent;
     }
     .guide-actions button {
       border: 1px solid var(--accent);
-      border-radius: 7px;
-      padding: 10px 14px;
+      border-radius: 8px;
+      min-height: 44px;
+      padding: 10px 15px;
       background: var(--accent);
       color: white;
       font: inherit;
@@ -685,6 +723,11 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       font-size: 12px;
       font-weight: 800;
       text-align: center;
+      padding: 6px 10px;
+      border: 1px solid rgba(213,222,234,0.78);
+      border-radius: 99px;
+      background: rgba(244,247,251,0.88);
+      backdrop-filter: blur(10px);
     }
     label { display: grid; gap: 5px; color: var(--muted); font-size: 12px; font-weight: 700; }
     input, select {
@@ -704,6 +747,7 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       align-self: center;
     }
     .snapshot-title {
+      grid-column: 1 / -1;
       color: var(--muted);
       font-size: 12px;
       font-weight: 900;
@@ -804,10 +848,16 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       max-width: 100%;
       min-width: 0;
       overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-color: #9fb2c7 #edf2f8;
+      scrollbar-width: thin;
       border: 1px solid var(--line);
       border-radius: 8px;
       background: #f8fafc;
     }
+    .chart-wrap::-webkit-scrollbar { height: 10px; }
+    .chart-wrap::-webkit-scrollbar-track { background: #edf2f8; border-radius: 99px; }
+    .chart-wrap::-webkit-scrollbar-thumb { background: #9fb2c7; border-radius: 99px; border: 2px solid #edf2f8; }
     .chart-wrap svg {
       display: block;
       width: 100%;
@@ -933,6 +983,8 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       display: inline-flex;
       gap: 6px;
       align-items: center;
+      max-width: 100%;
+      white-space: normal;
       border: 0;
       border-radius: 6px;
       padding: 2px 4px;
@@ -1043,32 +1095,59 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
     .chip.gate { background: #dde7f2; color: #2e4a68; }
     .note { display: none; padding: 14px 16px; margin: 18px 0; }
     body.final-mode .note { display: block; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
     @media (max-width: 900px) {
+      html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+      }
       .toolbar, .cards, .grid-two, .lead-grid, .guide-hero, .landing-stage, .stat-strip { grid-template-columns: 1fr; }
       .stat-item { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
       .stat-item:first-child { border-top: 0; }
-      header {
-        justify-content: space-between;
-        align-items: center;
+      .topbar {
+        display: flex;
+        flex-direction: column;
+        width: 100vw;
+        max-width: 100vw;
+        align-items: flex-start;
         gap: 10px;
-        padding: 12px 14px;
+        padding: 13px 18px;
       }
-      header .kicker {
-        max-width: 130px;
-        font-size: 10px;
-        line-height: 1.18;
+      .site-title {
+        width: 100%;
       }
-      header h1 {
-        max-width: 170px;
-        font-size: 20px;
-        line-height: 1.08;
-        text-align: right;
+      nav {
+        width: 100%;
+        justify-content: flex-start;
       }
       .landing-stage {
         padding: 36px 0 54px;
         gap: 34px;
+      }
+      .landing-stage > *,
+      .landing-title,
+      .landing-copy {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+      }
+      .landing-title {
+        overflow-wrap: normal;
+      }
+      main,
+      .guide-step,
+      .guide-card,
+      section > .section-head,
+      section > .section-head > div,
+      .guide-card > .section-head p {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+      }
+      section > .section-head p,
+      .guide-card > .section-head p {
+        overflow-wrap: break-word;
+        max-width: 34ch;
       }
       section > .section-head { display: grid; }
       .guide-card > .section-head h2 {
@@ -1082,20 +1161,48 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
         min-width: 0;
         max-width: none;
       }
+      #scatterLegend,
+      #similarityLegend {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: start;
+        max-width: 34ch;
+      }
+      #scatterLegend .legend-item,
+      #similarityLegend .legend-item {
+        width: 100%;
+      }
       .chart-wrap svg { min-width: 680px; }
       .landing-title, .lane-step .section-head h2 {
         font-size: clamp(36px, 11vw, 44px);
       }
+      .landing-title {
+        width: min(100%, 14ch);
+        max-width: 14ch;
+      }
+      .landing-copy {
+        width: min(100%, 34ch);
+        max-width: 34ch;
+      }
+      .landing-actions,
+      .landing-actions .button {
+        width: 100%;
+      }
       main { padding: 14px; }
+      .guide-actions {
+        position: static;
+        margin-top: 22px;
+      }
       .timeline-row { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body class="landing-mode">
-<header>
-  <div class="kicker">Academic Research Skills</div>
-  <h1>Skill Set Visual Atlas</h1>
-  <p>A guided path for choosing among collected academic research skill sets.</p>
+<header class="topbar">
+  <div class="site-title">Academic Research Skills</div>
+  <nav>
+    <a class="nav-link" href="metrics.html">Metric Guide</a>
+  </nav>
 </header>
 <main>
   <div class="guide-progress" aria-label="Guided reading progress">
@@ -1114,9 +1221,11 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       <div class="landing-stage">
         <div>
           <p class="landing-eyebrow">Academic skill collection</p>
-          <h2 class="landing-title">Find the right research skill set.</h2>
+          <h1 class="landing-title">Find the right research skill set.</h1>
           <p class="landing-copy">A short guide turns the collection into a shortlist, then reveals quality, coverage, workflow order, and merge risk only when you need them.</p>
-          <button id="landingStart" class="landing-cta" type="button">Start guide</button>
+          <div class="landing-actions">
+            <button id="landingStart" class="button primary" type="button">Start guide</button>
+          </div>
         </div>
         <div class="snapshot" aria-label="Collection snapshot">
           <p class="snapshot-title">Collection snapshot</p>
@@ -1206,7 +1315,7 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
         <div class="section-head">
           <div>
             <h2>Step 4: compare quality evidence</h2>
-            <p>This step introduces the scoring dimensions. Hover labels or score values to see definitions and heuristic caveats.</p>
+            <p>This step introduces the scoring dimensions. Hover labels or score values to see formula definitions and caveats.</p>
           </div>
         </div>
         <details>
@@ -1324,9 +1433,9 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
   </div>
 
   <div class="guide-actions">
-    <button id="prevStep" class="secondary" type="button">Back</button>
+    <button id="prevStep" class="button secondary" type="button">Back</button>
     <div id="stepStatus" class="step-status">Step 1 of 8</div>
-    <button id="nextStep" type="button">Next</button>
+    <button id="nextStep" class="button primary" type="button">Next</button>
   </div>
 
   <div class="note">

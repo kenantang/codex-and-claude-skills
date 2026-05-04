@@ -10,7 +10,7 @@ For comparing the steps, substeps, and relative order inside each skill set, rea
 
 For merge planning, compatibility risks, and conflict mitigation, read `MERGE_COMPATIBILITY_ANALYSIS.md`.
 
-For a visual dashboard, open `visualizations/index.html`.
+For visual exploration, open the Visual Atlas at `visualizations/index.html`. For score definitions and worked examples, open the Metric Guide at `visualizations/metrics.html`.
 
 For the final QA wrap-up, read `FINAL_AUDIT_REPORT.md`; machine-readable checks are in `FINAL_AUDIT_CHECKS.json`.
 
@@ -19,7 +19,9 @@ Exact tables are:
 - `SKILL_ANALYSIS.tsv` - per-skill length, area, design, grounding, and validation cues.
 - `SOURCE_ANALYSIS.tsv` - source-level design, construction, grounding, and reported-result assessment.
 - `REPOSITORY_ACTIVITY_ANALYSIS.tsv` - GitHub metrics merged with update/change summaries.
-- `QUALITY_SCORECARD.tsv` - heuristic source-level quality scores.
+- `QUALITY_SCORECARD.tsv` - formula-derived source-level quality scores.
+- `QUALITY_SCORE_COMPONENTS.tsv` - formula, component values, and 0-100 index for each source/metric pair.
+- `SOURCE_SELECTION_NOTES.tsv` - reader-facing source fit and caveat labels used alongside the formulas.
 - `SELECTION_PRIORITY.tsv` - practical starting priority by source.
 - `USE_CASE_RECOMMENDATIONS.tsv` - recommendations by academic workflow.
 - `AREA_BY_SOURCE.tsv` - source-by-area matrix.
@@ -33,6 +35,7 @@ Exact tables are:
 - `MERGE_CONFLICT_MATRIX.tsv` - merge conflict classes, severity, and mitigations.
 - `MERGE_COVERAGE_PLAN.tsv` - coverage status, merge risk, and role assignment by area.
 - `MERGE_CANONICAL_ROUTING.tsv` - recommended primary/default source routing by user intent.
-- `visualizations/index.html` - standalone interactive visual dashboard.
+- `visualizations/index.html` - standalone interactive Visual Atlas.
+- `visualizations/metrics.html` - standalone step-wise Metric Guide with excerpts, formulas, score scales, and context caveats.
 - `FINAL_AUDIT_REPORT.md` and `FINAL_AUDIT_CHECKS.json` - final QA report and machine-readable check output.
 - `GITHUB_REPO_METRICS.tsv` and `GIT_ACTIVITY.tsv` - raw repository metrics and sampled commit history.

@@ -7,3 +7,11 @@ __pycache__/
 **/.claude/settings.local.json
 **/.claude/projects/
 **/.claude/debug/
+**/.claude/file-history/
+**/.claude/history.jsonl
+**/.claude/ide/
+**/.claude/plugins/installed_plugins.json
+**/.claude/shell-snapshots/
+**/.claude/stats-cache.json
+**/.claude/statsig/
+**/.claude/todos/

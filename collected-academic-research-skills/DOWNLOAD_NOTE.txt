@@ -1,3 +1,11 @@
-Temporary clone cache: /private/tmp/academic-skill-sources-74956
-Second-pass temporary clone cache: /private/tmp/academic-skill-sources-second-27740
-Third-pass temporary clone cache: /private/tmp/academic-skill-sources-third-31912
+Download note
+
+The collected source files were copied from three temporary clone caches during the search-and-collection pass on 2026-05-03:
+
+- /private/tmp/academic-skill-sources-74956
+- /private/tmp/academic-skill-sources-second-27740
+- /private/tmp/academic-skill-sources-third-31912
+
+These paths are historical provenance notes only. The repository does not depend on the temporary clone caches.
+
+Local Claude runtime state from upstream archives, such as config files, file history, IDE locks, shell snapshots, stats caches, and todo/history logs, is intentionally excluded from the tracked collection. Skill files, agents, docs, references, scripts, templates, assets, and analysis outputs remain tracked.

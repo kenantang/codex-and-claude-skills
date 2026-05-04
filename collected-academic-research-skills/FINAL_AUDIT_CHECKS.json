@@ -1,15 +1,15 @@
 {
   "summary": {
-    "total_files_read": 10565,
-    "collection_files_read": 10472,
-    "source_files_read": 10429,
-    "bytes_read": 264866524,
+    "total_files_read": 10322,
+    "collection_files_read": 10216,
+    "source_files_read": 10127,
+    "bytes_read": 268055986,
     "standard_skill_files": 1066,
     "source_directories": 33,
-    "tsv_files_validated": 24,
+    "tsv_files_validated": 26,
     "duplicate_skill_names_observed": 242,
-    "nul_byte_files_detected": 127,
-    "passes": 41,
+    "nul_byte_files_detected": 165,
+    "passes": 49,
     "notes": 2,
     "failures": 0
   },
@@ -17,7 +17,7 @@
     {
       "name": "full-tree read",
       "status": "PASS",
-      "detail": "read 10565 files, 264,866,524 bytes"
+      "detail": "read 10322 files, 268,055,986 bytes"
     },
     {
       "name": "zero-byte files",
@@ -27,12 +27,22 @@
     {
       "name": "binary/NUL-byte files",
       "status": "NOTE",
-      "detail": "127 files contain NUL bytes; treated as binary/support artifacts"
+      "detail": "165 files contain NUL bytes; treated as binary/support artifacts"
     },
     {
       "name": "UTF-8 text files",
       "status": "PASS",
       "detail": "all recognized text files decode as UTF-8"
+    },
+    {
+      "name": "Claude runtime state excluded",
+      "status": "PASS",
+      "detail": "no local Claude runtime state/config files found in the collection tree"
+    },
+    {
+      "name": "obvious secret token patterns",
+      "status": "PASS",
+      "detail": "no Anthropic, OpenAI, or GitHub token-looking strings found in repository content"
     },
     {
       "name": "SKILL.md count",
@@ -88,6 +98,21 @@
       "name": "QUALITY_SCORECARD coverage",
       "status": "PASS",
       "detail": "QUALITY_SCORECARD.tsv covers all sources"
+    },
+    {
+      "name": "formula score ranges",
+      "status": "PASS",
+      "detail": "all quality scores are within 1-5 or 0-100 bounds"
+    },
+    {
+      "name": "QUALITY_SCORE_COMPONENTS coverage",
+      "status": "PASS",
+      "detail": "component table has all 8 formula metrics for all sources"
+    },
+    {
+      "name": "SOURCE_SELECTION_NOTES coverage",
+      "status": "PASS",
+      "detail": "selection notes cover all sources"
     },
     {
       "name": "AREA_COUNTS total",
@@ -155,6 +180,11 @@
       "detail": "QUALITY_SCORECARD.tsv: 21 columns, 33 data rows"
     },
     {
+      "name": "TSV columns: QUALITY_SCORE_COMPONENTS.tsv",
+      "status": "PASS",
+      "detail": "QUALITY_SCORE_COMPONENTS.tsv: 6 columns, 264 data rows"
+    },
+    {
       "name": "TSV columns: REPOSITORY_ACTIVITY_ANALYSIS.tsv",
       "status": "PASS",
       "detail": "REPOSITORY_ACTIVITY_ANALYSIS.tsv: 17 columns, 33 data rows"
@@ -183,6 +213,11 @@
       "name": "TSV columns: SOURCE_ANALYSIS.tsv",
       "status": "PASS",
       "detail": "SOURCE_ANALYSIS.tsv: 18 columns, 33 data rows"
+    },
+    {
+      "name": "TSV columns: SOURCE_SELECTION_NOTES.tsv",
+      "status": "PASS",
+      "detail": "SOURCE_SELECTION_NOTES.tsv: 3 columns, 33 data rows"
     },
     {
       "name": "TSV columns: TASK_STYLE_AXES.tsv",
@@ -220,9 +255,14 @@
       "detail": "all local Markdown links resolve"
     },
     {
-      "name": "dashboard embedded data",
+      "name": "Visual Atlas embedded data",
       "status": "PASS",
       "detail": "33 sources, 12 areas, 32 similarity edges, 308 style rows, 15 routing rows"
+    },
+    {
+      "name": "Metric Guide formula disclosure",
+      "status": "PASS",
+      "detail": "metrics.html exposes formula score provenance and component table references"
     },
     {
       "name": "merge collision table",
@@ -231,16 +271,23 @@
     }
   ],
   "selected_hashes": {
-    "README.md": "5b14075a06c3f16181ad19eb368c0c2ade35cdbfe6b16b489a8aa1aa83f7af7b",
-    "collected-academic-research-skills/README.md": "506f0fe530fd08d4045c5e2ddc7cd413cf40d93860536824572041f8ad78883a",
-    "collected-academic-research-skills/ANALYSIS.md": "91ca1caa662925b77273dad96deeaa4a67c9b9ddf2c588512f3adfa457742e5d",
-    "collected-academic-research-skills/SKILLSET_SPECTRUMS.md": "cb38463d43862bb8972ef6b49ae5f388f06538ca13ec167a8b1311d8df3ed3ae",
+    "README.md": "af0888fe3914885d5ef000c3b847a84228b3097010ceb3e3c0efaec019d3c2f8",
+    "collected-academic-research-skills/README.md": "c985c589a09d36eea88edd3b64da8ad20e084b31a5e21a4bfa94f2866778786c",
+    "collected-academic-research-skills/ANALYSIS.md": "43a57416657d50a9dca9bc178966a7f591b92f6c2c79de38fec8946236a07d72",
+    "collected-academic-research-skills/SKILLSET_SPECTRUMS.md": "94d71a86999770d85accea22d20bb28e46d723e732ee8a0643fe445525c8b0b8",
     "collected-academic-research-skills/TASK_TREATMENT_AND_STYLE_COMPARISON.md": "2c088c71e31f5dc2257ab67fb78a11e9de344a334c02a5bf1f5f3cad495831b5",
     "collected-academic-research-skills/WORKFLOW_ORDER_ANALYSIS.md": "5949747a019e2fb418e6206bdbb57849a81c258ce6a0fe506aa38de8166430eb",
     "collected-academic-research-skills/MERGE_COMPATIBILITY_ANALYSIS.md": "07d864648873523e477b2df707831915ac9a0ab9a55b19de532144109bf4cea9",
-    "collected-academic-research-skills/FINAL_AUDIT_REPORT.md": "1ced1df1c95bf9b990217df416d99ddeb7f274f09342da932a8fbb192f41b94a",
-    "collected-academic-research-skills/visualizations/index.html": "131baaf046da5de1a694ddfbf7a9930d21e680bd1b6656beb52b95c9f4af9f64",
-    "collected-academic-research-skills/scripts/generate_visual_dashboard.py": "8e9ee2c1c62753fd3ab52efae04a9799829a923d9cde50302a75dd89fe5432c7",
-    "collected-academic-research-skills/scripts/final_quality_check.py": "fa89ba0a0b5c1d38ca883bf87e415b7f7d7cb192544f8396792656288b6074ad"
+    "collected-academic-research-skills/FINAL_AUDIT_REPORT.md": "3331f6f2cc49579bfd3d0bf43dbf5a9e98f98dd950280c8189f6c79798a254b1",
+    "collected-academic-research-skills/QUALITY_SCORECARD.tsv": "bae329642626b460a3ed133aaacb4c92b2236cdf0704da9e6c2f9fcecbc54a4c",
+    "collected-academic-research-skills/QUALITY_SCORE_COMPONENTS.tsv": "273716abe0dd5c1006a0fff8d43ba6b2eb8cdc8cceedfd84321a1b1b0b5f4ae6",
+    "collected-academic-research-skills/SOURCE_SELECTION_NOTES.tsv": "fc21a3af8779f42239dccc2174a9922656a377dc4f9b1904c87a6f3c75b3e16a",
+    "collected-academic-research-skills/visualizations/index.html": "83e6638bd5a689410df8792300afca7387db8e6f415561c8aeb213e5e8e3c8bb",
+    "collected-academic-research-skills/visualizations/metrics.html": "64674b854773de132b677fb06bb5fb48b7364b216979045e875cea7825982b6f",
+    "collected-academic-research-skills/scripts/generate_visual_dashboard.py": "046a9d95a9fda6b0e772703513b8f3743dd8d077276657a6ebee08f11bc14b42",
+    "collected-academic-research-skills/scripts/generate_metric_guide.py": "90d77ea944d3bcc2cd83308e6271059213d1e6e0c510d1c74bce271b67dffe31",
+    "collected-academic-research-skills/scripts/generate_reproducible_scorecard.py": "2f8bb1a0dd8d995d06e4e6fe4127428c159b3122a129f8e037239a40c9b911ad",
+    "collected-academic-research-skills/scripts/generate_skillset_spectrums.py": "db71689b6aa70f959183be902914fba84757955962b36ceb43bd97cc59b6aa1b",
+    "collected-academic-research-skills/scripts/final_quality_check.py": "814c9504ece5805574b01e8b053b228535f4dececbb8e2af08a5119f19c11acf"
   }
 }
